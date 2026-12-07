@@ -1,0 +1,45 @@
+SHORTS BATCH 02 — physical, visible cringe moments (modelled on "The wave": 897 views, 87% watched)
+Each: the awkward moment in the first second → one real, cautiously phrased psychology point → share line → a last line
+that loops back into the first. The narration text below is EXACTLY what is recorded (between the === lines).
+
+=== B01 THE HUG ===
+You go in for a hug. They go in for a handshake. Now your hand is somewhere near their stomach. Why does this keep happening? Without noticing, we copy the people we're with. Psychologists call it the chameleon effect. So when you're both waiting to copy each other, nobody actually leads. Send this to the friend who always goes for the hug. And next time you say goodbye…
+
+=== B02 THE DOOR ===
+The sign says pull. You push. Hard. In front of everyone. Here's the thing: it might not be you. A designer named Don Norman pointed out that many doors are badly designed: the handle says pull, even when the door wants a push. People even call them Norman doors. So it's not that you can't open a door. The door is lying to you. Send this to the friend who fights every door. Now… push or pull?
+
+=== B03 THE TRIP ===
+You trip on the sidewalk. Nobody's hurt. And then… you start jogging. Like you meant to. Why? Sociologist Erving Goffman described something he called face-work: the little performances we put on to protect how others see us. The jog isn't for you. It's for the strangers who might be watching. Spoiler: they've already forgotten. Send this to the friend who jogs it off. And the next time you trip…
+
+=== B04 "WAS THAT MY NAME?" ===
+Someone calls your name across the room. You turn around and wave. They were talking to someone else. Your brain is always listening for your name, even in a noisy room. Psychologists call it the cocktail party effect. It's so tuned to your name that it reacts to anything that sounds close enough. Your brain isn't being dramatic. It's on guard. Send this to the friend who turns around for everyone. Wait… did someone just say your name?
+
+=== B05 THE PHANTOM BUZZ ===
+You feel your phone buzz. You check it. Nothing. No message. No call. You're not imagining things. It's called phantom vibration. In one study, about two in three hospital staff said they'd felt it. When your brain is waiting for a message, it can mistake a tiny twitch for a buzz. Your brain is so ready for the message that it hears it early. Send this to the friend who checks their phone every minute. Did yours just buzz?
+
+=== B06 THE DOOR HOLD ===
+Someone holds the door for you. But you're still really far away. So now you're doing that awkward little jog. Why do you feel like you have to run? Psychologists describe a strong rule called reciprocity: when someone does something for us, we feel pressure to pay it back quickly. Their kindness turned into your cardio. Send this to the friend who holds the door way too early. And when you see that door open…
+
+=== B07 THE ELEVATOR ===
+The elevator doors close. Five strangers. Total silence. Everyone stares at the numbers. Why does it feel so weird? Sociologist Erving Goffman called it civil inattention: we politely notice each other, then look away, to show we're not a threat. The numbers are just a safe place to look. You're not awkward. You're being polite. Send this to the friend who always talks in elevators. Now… which floor?
+
+=== B08 THE SHAKY VOICE ===
+You stand up to present. Your heart is racing. And your voice starts to shake. Here's a strange trick. In one set of studies, people who told themselves "I am excited" before speaking did better than people who tried to calm down. Nerves and excitement feel almost the same in your body. You don't have to calm down. You just have to rename it. Send this to the friend with a presentation tomorrow. Now say it: "I am excited…"
+
+=== B09 YOUR OWN FACE ===
+You're on a video call. Someone's talking. And you're just… staring at your own face. You're not vain. Researchers studying video-call fatigue suggest that seeing yourself all day is a bit like being followed by a mirror. It keeps you checking how you look, and that's tiring. Try hiding your self-view. Your face is still there. You just stop judging it. Send this to the friend who fixes their hair on every call. And on your next call…
+
+=== B10 THE YAWN ===
+Someone yawns. And now you're yawning too. And so is the person next to you. Why are yawns contagious? Some research suggests we catch yawns more easily from people we feel close to: family and friends more than strangers. So that yawn might be a tiny sign of connection. Send this to the friend you always yawn with. Did you just yawn?
+
+SOURCES (cautious phrasing used in the narration)
+- B01 Chartrand & Bargh (1999). The chameleon effect: the perception–behavior link and social interaction. JPSP 76(6), 893–910.
+- B02 Norman (1988/2013). The Design of Everyday Things. ("Norman door" is the popular name for doors whose design misleads.)
+- B03 Goffman (1955). On face-work. Psychiatry 18(3), 213–231.
+- B04 Cherry (1953). JASA 25(5), 975–979; Moray (1959). Attention in dichotic listening. QJEP 11(1), 56–60 (own name breaks through).
+- B05 Rothberg et al. (2010). Phantom vibration syndrome among medical staff. BMJ 341, c6914 (about 68% reported it).
+- B06 Gouldner (1960). The norm of reciprocity. American Sociological Review 25(2), 161–178.
+- B07 Goffman (1963). Behavior in Public Places ("civil inattention").
+- B08 Brooks (2014). Get excited: reappraising pre-performance anxiety as excitement. JEP: General 143(3), 1144–1158.
+- B09 Bailenson (2021). Nonverbal overload: a theoretical argument for the causes of Zoom fatigue. Technology, Mind, and Behavior 2(1).
+- B10 Norscia & Palagi (2011). Yawn contagion and empathy in Homo sapiens. PLoS ONE 6(12), e28472.
