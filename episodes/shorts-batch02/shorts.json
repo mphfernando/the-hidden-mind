@@ -20,7 +20,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-09T09:00:00Z"
+  "publishAt": "2026-12-09T09:00:00Z",
+  "series": 11
  },
  {
   "id": "B01",
@@ -43,7 +44,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-09T17:00:00Z"
+  "publishAt": "2026-12-09T17:00:00Z",
+  "series": 12
  },
  {
   "id": "B03",
@@ -66,7 +68,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-10T01:00:00Z"
+  "publishAt": "2026-12-10T01:00:00Z",
+  "series": 13
  },
  {
   "id": "B06",
@@ -89,7 +92,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-10T09:00:00Z"
+  "publishAt": "2026-12-10T09:00:00Z",
+  "series": 14
  },
  {
   "id": "B07",
@@ -112,7 +116,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-10T17:00:00Z"
+  "publishAt": "2026-12-10T17:00:00Z",
+  "series": 15
  },
  {
   "id": "B04",
@@ -135,7 +140,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-11T01:00:00Z"
+  "publishAt": "2026-12-11T01:00:00Z",
+  "series": 16
  },
  {
   "id": "B05",
@@ -158,7 +164,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-11T09:00:00Z"
+  "publishAt": "2026-12-11T09:00:00Z",
+  "series": 17
  },
  {
   "id": "B10",
@@ -181,7 +188,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-11T17:00:00Z"
+  "publishAt": "2026-12-11T17:00:00Z",
+  "series": 18
  },
  {
   "id": "B08",
@@ -204,7 +212,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-12T01:00:00Z"
+  "publishAt": "2026-12-12T01:00:00Z",
+  "series": 19
  },
  {
   "id": "B09",
@@ -227,6 +236,7 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-12T09:00:00Z"
+  "publishAt": "2026-12-12T09:00:00Z",
+  "series": 20
  }
 ]
