@@ -127,6 +127,10 @@ Target audience: USA. US Eastern is UTC−5 until 8 Mar 2027 (then UTC−4: make
   Best ever: "Why 'ok.' with a period feels rude" 1,755 views, 94.9% avg viewed. RULES: max ~3 Shorts per episode story;
   every Short needs a NEW specific moment in second 1; no advice-first openers; fresh standalone Short scripts beat re-cuts;
   fewer fresh Shorts > more recycled ones.
+- 7 Dec 2026 ANALYTICS (batch 01 native Shorts, data to ~5 Dec): a 4-day posting gap (30 Nov–2 Dec, batch not uploaded
+  for lack of a token) dropped daily views to 24, 10, 2; the day Shorts returned (4 Dec) = 1,466 views. NEVER leave the
+  queue empty: get the token BEFORE the queue runs out. Batch 01: "The wave" 897 views / 87% (physical, visible cringe moment
+  = best format); typo 303 / 60%; "we need to talk" 211 / 57%; "Seen" 138 / 34% (texting topics now fatigued). 0 subs, ~1 share.
 - The Analytics API (host youtubeanalytics.googleapis.com, scope yt-analytics.readonly) has its own quota: it worked on
   22 Nov while the Data API (www.googleapis.com) was 403 quotaExceeded. Save the same token for both hosts.
 - Long episodes get few views on a new channel; Shorts drive discovery. Check numbers with the Data API after 08:00 UTC

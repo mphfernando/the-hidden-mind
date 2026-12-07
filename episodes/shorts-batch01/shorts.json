@@ -170,7 +170,9 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-07T17:00:00Z"
+  "publishAt": "2026-12-07T17:00:00Z",
+  "youtube_id": "munxKcpK2RU",
+  "status": "uploaded PRIVATE via API, publishAt 2026-12-07T17:00:00Z"
  },
  {
   "id": "S03",
@@ -193,7 +195,7 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-08T01:00:00Z"
+  "publishAt": "2026-12-08T09:00:00Z"
  },
  {
   "id": "S04",
@@ -216,7 +218,7 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-08T09:00:00Z"
+  "publishAt": "2026-12-08T17:00:00Z"
  },
  {
   "id": "S08",
@@ -239,6 +241,6 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-08T17:00:00Z"
+  "publishAt": "2026-12-09T01:00:00Z"
  }
 ]
