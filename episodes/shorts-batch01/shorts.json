@@ -195,7 +195,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-13T09:00:00Z"
+  "publishAt": "2026-12-17T09:00:00Z",
+  "series": 19
  },
  {
   "id": "S04",
@@ -218,7 +219,8 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-13T17:00:00Z"
+  "publishAt": "2026-12-17T17:00:00Z",
+  "series": 20
  },
  {
   "id": "S08",
@@ -241,6 +243,7 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2026-12-14T01:00:00Z"
+  "publishAt": "2026-12-18T01:00:00Z",
+  "series": 21
  }
 ]
