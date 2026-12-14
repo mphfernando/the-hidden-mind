@@ -1,0 +1,1905 @@
+{
+ "title": "Shorts batch 02",
+ "duration": 275.9,
+ "shots": [
+  {
+   "id": "h1",
+   "start": 0,
+   "line": "You go in for a hug.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 1.51
+  },
+  {
+   "id": "h2",
+   "start": 1.51,
+   "line": "They go in for a handshake.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 3.55
+  },
+  {
+   "id": "h3",
+   "start": 3.55,
+   "line": "Now your hand is somewhere near their stomach.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 6.43
+  },
+  {
+   "id": "h4",
+   "start": 6.43,
+   "line": "Why does this keep happening?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 8.3
+  },
+  {
+   "id": "h5",
+   "start": 8.3,
+   "line": "Without noticing, we copy the people we're with.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 11.56
+  },
+  {
+   "id": "h6",
+   "start": 11.56,
+   "line": "Psychologists call it the chameleon effect.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 14.45
+  },
+  {
+   "id": "h7",
+   "start": 14.45,
+   "line": "So when you're both waiting to copy each other, nobody actually leads.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 19.12
+  },
+  {
+   "id": "h8",
+   "start": 19.12,
+   "line": "Send this to the friend who always goes for the hug.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 24.48
+  },
+  {
+   "id": "h9",
+   "start": 24.48,
+   "line": "And next time you say goodbye…",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B01",
+    "title": [
+     "HUG OR",
+     "HANDSHAKE?"
+    ]
+   },
+   "end": 26.25
+  },
+  {
+   "id": "o1",
+   "start": 26.25,
+   "line": "The sign says pull. You push. Hard. In front of everyone.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B02",
+    "title": [
+     "PUSHED A",
+     "\"PULL\" DOOR?"
+    ]
+   },
+   "end": 30.11
+  },
+  {
+   "id": "o2",
+   "start": 30.11,
+   "line": "Here's the thing: it might not be you.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B02",
+    "title": [
+     "PUSHED A",
+     "\"PULL\" DOOR?"
+    ]
+   },
+   "end": 33.03
+  },
+  {
+   "id": "o3",
+   "start": 33.03,
+   "line": "A designer named Don Norman pointed out that many doors are badly designed:",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B02",
+    "title": [
+     "PUSHED A",
+     "\"PULL\" DOOR?"
+    ]
+   },
+   "end": 37.88
+  },
+  {
+   "id": "o4",
+   "start": 37.88,
+   "line": "the handle says pull, even when the door wants a push.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B02",
+    "title": [
+     "PUSHED A",
+     "\"PULL\" DOOR?"
+    ]
+   },
+   "end": 41.7
+  },
+  {
+   "id": "o5",
+   "start": 41.7,
+   "line": "People even call them Norman doors.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B02",
+    "title": [
+     "PUSHED A",
+     "\"PULL\" DOOR?"
+    ]
+   },
+   "end": 44.14
+  },
+  {
+   "id": "o6",
+   "start": 44.14,
+   "line": "So it's not that you can't open a door. The door is lying to you.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B02",
+    "title": [
+     "PUSHED A",
+     "\"PULL\" DOOR?"
+    ]
+   },
+   "end": 48.97
+  },
+  {
+   "id": "o7",
+   "start": 48.97,
+   "line": "Send this to the friend who fights every door.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B02",
+    "title": [
+     "PUSHED A",
+     "\"PULL\" DOOR?"
+    ]
+   },
+   "end": 52.21
+  },
+  {
+   "id": "o8",
+   "start": 52.21,
+   "line": "Now… push or pull?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B02",
+    "title": [
+     "PUSHED A",
+     "\"PULL\" DOOR?"
+    ]
+   },
+   "end": 54.99
+  },
+  {
+   "id": "r1",
+   "start": 54.99,
+   "line": "You trip on the sidewalk. Nobody's hurt.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 57.62
+  },
+  {
+   "id": "r2",
+   "start": 57.62,
+   "line": "And then… you start jogging. Like you meant to.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 61.69
+  },
+  {
+   "id": "r3",
+   "start": 61.69,
+   "line": "Why?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 62.83
+  },
+  {
+   "id": "r4",
+   "start": 62.83,
+   "line": "Sociologist Erving Goffman described something he called face-work:",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 67.23
+  },
+  {
+   "id": "r5",
+   "start": 67.23,
+   "line": "the little performances we put on to protect how others see us.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 71.07
+  },
+  {
+   "id": "r6",
+   "start": 71.07,
+   "line": "The jog isn't for you. It's for the strangers who might be watching.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 75.37
+  },
+  {
+   "id": "r7",
+   "start": 75.37,
+   "line": "Spoiler: they've already forgotten.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 78.19
+  },
+  {
+   "id": "r8",
+   "start": 78.19,
+   "line": "Send this to the friend who jogs it off.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 80.98
+  },
+  {
+   "id": "r9",
+   "start": 80.98,
+   "line": "And the next time you trip…",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B03",
+    "title": [
+     "TRIPPED AND",
+     "STARTED JOGGING?"
+    ]
+   },
+   "end": 82.82
+  },
+  {
+   "id": "m1",
+   "start": 82.82,
+   "line": "Someone calls your name across the room. You turn around and wave.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B04",
+    "title": [
+     "WAIT… WAS THAT",
+     "MY NAME?"
+    ]
+   },
+   "end": 87.12
+  },
+  {
+   "id": "m2",
+   "start": 87.12,
+   "line": "They were talking to someone else.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B04",
+    "title": [
+     "WAIT… WAS THAT",
+     "MY NAME?"
+    ]
+   },
+   "end": 89.19
+  },
+  {
+   "id": "m3",
+   "start": 89.19,
+   "line": "Your brain is always listening for your name, even in a noisy room.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B04",
+    "title": [
+     "WAIT… WAS THAT",
+     "MY NAME?"
+    ]
+   },
+   "end": 93.67
+  },
+  {
+   "id": "m4",
+   "start": 93.67,
+   "line": "Psychologists call it the cocktail party effect.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B04",
+    "title": [
+     "WAIT… WAS THAT",
+     "MY NAME?"
+    ]
+   },
+   "end": 96.8
+  },
+  {
+   "id": "m5",
+   "start": 96.8,
+   "line": "It's so tuned to your name that it reacts to anything that sounds close enough.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B04",
+    "title": [
+     "WAIT… WAS THAT",
+     "MY NAME?"
+    ]
+   },
+   "end": 101.52
+  },
+  {
+   "id": "m6",
+   "start": 101.52,
+   "line": "Your brain isn't being dramatic. It's on guard.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B04",
+    "title": [
+     "WAIT… WAS THAT",
+     "MY NAME?"
+    ]
+   },
+   "end": 105.01
+  },
+  {
+   "id": "m7",
+   "start": 105.01,
+   "line": "Send this to the friend who turns around for everyone.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B04",
+    "title": [
+     "WAIT… WAS THAT",
+     "MY NAME?"
+    ]
+   },
+   "end": 108.45
+  },
+  {
+   "id": "m8",
+   "start": 108.45,
+   "line": "Wait… did someone just say your name?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B04",
+    "title": [
+     "WAIT… WAS THAT",
+     "MY NAME?"
+    ]
+   },
+   "end": 111.14
+  },
+  {
+   "id": "z1",
+   "start": 111.14,
+   "line": "You feel your phone buzz. You check it.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B05",
+    "title": [
+     "PHONE BUZZED…",
+     "OR DID IT?"
+    ]
+   },
+   "end": 113.91
+  },
+  {
+   "id": "z2",
+   "start": 113.91,
+   "line": "Nothing. No message. No call.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B05",
+    "title": [
+     "PHONE BUZZED…",
+     "OR DID IT?"
+    ]
+   },
+   "end": 117.07
+  },
+  {
+   "id": "z3",
+   "start": 117.07,
+   "line": "You're not imagining things. It's called phantom vibration.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B05",
+    "title": [
+     "PHONE BUZZED…",
+     "OR DID IT?"
+    ]
+   },
+   "end": 121.17
+  },
+  {
+   "id": "z4",
+   "start": 121.17,
+   "line": "In one study, about two in three hospital staff said they'd felt it.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B05",
+    "title": [
+     "PHONE BUZZED…",
+     "OR DID IT?"
+    ]
+   },
+   "end": 125.43
+  },
+  {
+   "id": "z5",
+   "start": 125.43,
+   "line": "When your brain is waiting for a message, it can mistake a tiny twitch for a buzz.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B05",
+    "title": [
+     "PHONE BUZZED…",
+     "OR DID IT?"
+    ]
+   },
+   "end": 130.72
+  },
+  {
+   "id": "z6",
+   "start": 130.72,
+   "line": "Your brain is so ready for the message that it hears it early.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B05",
+    "title": [
+     "PHONE BUZZED…",
+     "OR DID IT?"
+    ]
+   },
+   "end": 134.56
+  },
+  {
+   "id": "z7",
+   "start": 134.56,
+   "line": "Send this to the friend who checks their phone every minute.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B05",
+    "title": [
+     "PHONE BUZZED…",
+     "OR DID IT?"
+    ]
+   },
+   "end": 138.0
+  },
+  {
+   "id": "z8",
+   "start": 138.0,
+   "line": "Did yours just buzz?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B05",
+    "title": [
+     "PHONE BUZZED…",
+     "OR DID IT?"
+    ]
+   },
+   "end": 139.8
+  },
+  {
+   "id": "q1",
+   "start": 139.8,
+   "line": "Someone holds the door for you.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 141.6
+  },
+  {
+   "id": "q2",
+   "start": 141.6,
+   "line": "But you're still really far away.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 143.9
+  },
+  {
+   "id": "q3",
+   "start": 143.9,
+   "line": "So now you're doing that awkward little jog.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 146.79
+  },
+  {
+   "id": "q4",
+   "start": 146.79,
+   "line": "Why do you feel like you have to run?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 148.99
+  },
+  {
+   "id": "q5",
+   "start": 148.99,
+   "line": "Psychologists describe a strong rule called reciprocity:",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 153.04
+  },
+  {
+   "id": "q6",
+   "start": 153.04,
+   "line": "when someone does something for us, we feel pressure to pay it back quickly.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 157.4
+  },
+  {
+   "id": "q7",
+   "start": 157.4,
+   "line": "Their kindness turned into your cardio.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 160.36
+  },
+  {
+   "id": "q8",
+   "start": 160.36,
+   "line": "Send this to the friend who holds the door way too early.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 163.96
+  },
+  {
+   "id": "q9",
+   "start": 163.96,
+   "line": "And when you see that door open…",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B06",
+    "title": [
+     "THE AWKWARD",
+     "DOOR JOG"
+    ]
+   },
+   "end": 166.0
+  },
+  {
+   "id": "e1",
+   "start": 166.0,
+   "line": "The elevator doors close.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 167.92
+  },
+  {
+   "id": "e2",
+   "start": 167.92,
+   "line": "Five strangers. Total silence.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 171.36
+  },
+  {
+   "id": "e3",
+   "start": 171.36,
+   "line": "Everyone stares at the numbers.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 173.73
+  },
+  {
+   "id": "e4",
+   "start": 173.73,
+   "line": "Why does it feel so weird?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 175.97
+  },
+  {
+   "id": "e5",
+   "start": 175.97,
+   "line": "Sociologist Erving Goffman called it civil inattention:",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 180.2
+  },
+  {
+   "id": "e6",
+   "start": 180.2,
+   "line": "we politely notice each other, then look away, to show we're not a threat.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 184.75
+  },
+  {
+   "id": "e7",
+   "start": 184.75,
+   "line": "The numbers are just a safe place to look.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 187.39
+  },
+  {
+   "id": "e8",
+   "start": 187.39,
+   "line": "You're not awkward. You're being polite.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 189.97
+  },
+  {
+   "id": "e9",
+   "start": 189.97,
+   "line": "Send this to the friend who always talks in elevators.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 192.64
+  },
+  {
+   "id": "e10",
+   "start": 192.64,
+   "line": "Now… which floor?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B07",
+    "title": [
+     "WHY ELEVATORS",
+     "FEEL SO WEIRD"
+    ]
+   },
+   "end": 194.3
+  },
+  {
+   "id": "k1",
+   "start": 194.3,
+   "line": "You stand up to present.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 195.74
+  },
+  {
+   "id": "k2",
+   "start": 195.74,
+   "line": "Your heart is racing.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 197.45
+  },
+  {
+   "id": "k3",
+   "start": 197.45,
+   "line": "And your voice starts to shake.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 199.16
+  },
+  {
+   "id": "k4",
+   "start": 199.16,
+   "line": "Here's a strange trick.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 201.33
+  },
+  {
+   "id": "k5",
+   "start": 201.33,
+   "line": "In one set of studies, people who told themselves \"I am excited\" before speaking did better than people who tried to calm down.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 210.98
+  },
+  {
+   "id": "k6",
+   "start": 210.98,
+   "line": "Nerves and excitement feel almost the same in your body.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 214.61
+  },
+  {
+   "id": "k7",
+   "start": 214.61,
+   "line": "You don't have to calm down. You just have to rename it.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 218.09
+  },
+  {
+   "id": "k8",
+   "start": 218.09,
+   "line": "Send this to the friend with a presentation tomorrow.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 220.95
+  },
+  {
+   "id": "k9",
+   "start": 220.95,
+   "line": "Now say it: \"I am excited…\"",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B08",
+    "title": [
+     "VOICE SHAKING",
+     "ON STAGE?"
+    ]
+   },
+   "end": 224.01
+  },
+  {
+   "id": "f1",
+   "start": 224.01,
+   "line": "You're on a video call. Someone's talking.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 226.72
+  },
+  {
+   "id": "f2",
+   "start": 226.72,
+   "line": "And you're just… staring at your own face.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 229.8
+  },
+  {
+   "id": "f3",
+   "start": 229.8,
+   "line": "You're not vain.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 231.17
+  },
+  {
+   "id": "f4",
+   "start": 231.17,
+   "line": "Researchers studying video-call fatigue suggest that seeing yourself all day is a bit like being followed by a mirror.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 238.23
+  },
+  {
+   "id": "f5",
+   "start": 238.23,
+   "line": "It keeps you checking how you look, and that's tiring.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 241.67
+  },
+  {
+   "id": "f6",
+   "start": 241.67,
+   "line": "Try hiding your self-view.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 243.84
+  },
+  {
+   "id": "f7",
+   "start": 243.84,
+   "line": "Your face is still there. You just stop judging it.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 247.09
+  },
+  {
+   "id": "f8",
+   "start": 247.09,
+   "line": "Send this to the friend who fixes their hair on every call.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 250.82
+  },
+  {
+   "id": "f9",
+   "start": 250.82,
+   "line": "And on your next call…",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B09",
+    "title": [
+     "STARING AT YOUR",
+     "OWN FACE?"
+    ]
+   },
+   "end": 252.54
+  },
+  {
+   "id": "y1",
+   "start": 252.54,
+   "line": "Someone yawns.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B10",
+    "title": [
+     "WHY YAWNS",
+     "ARE CONTAGIOUS"
+    ]
+   },
+   "end": 254.01
+  },
+  {
+   "id": "y2",
+   "start": 254.01,
+   "line": "And now you're yawning too.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B10",
+    "title": [
+     "WHY YAWNS",
+     "ARE CONTAGIOUS"
+    ]
+   },
+   "end": 255.92
+  },
+  {
+   "id": "y3",
+   "start": 255.92,
+   "line": "And so is the person next to you.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B10",
+    "title": [
+     "WHY YAWNS",
+     "ARE CONTAGIOUS"
+    ]
+   },
+   "end": 257.91
+  },
+  {
+   "id": "y4",
+   "start": 257.91,
+   "line": "Why are yawns contagious?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B10",
+    "title": [
+     "WHY YAWNS",
+     "ARE CONTAGIOUS"
+    ]
+   },
+   "end": 260.33
+  },
+  {
+   "id": "y5",
+   "start": 260.33,
+   "line": "Some research suggests we catch yawns more easily from people we feel close to: family and friends more than strangers.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B10",
+    "title": [
+     "WHY YAWNS",
+     "ARE CONTAGIOUS"
+    ]
+   },
+   "end": 267.73
+  },
+  {
+   "id": "y6",
+   "start": 267.73,
+   "line": "So that yawn might be a tiny sign of connection.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B10",
+    "title": [
+     "WHY YAWNS",
+     "ARE CONTAGIOUS"
+    ]
+   },
+   "end": 271.25
+  },
+  {
+   "id": "y7",
+   "start": 271.25,
+   "line": "Send this to the friend you always yawn with.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B10",
+    "title": [
+     "WHY YAWNS",
+     "ARE CONTAGIOUS"
+    ]
+   },
+   "end": 274.24
+  },
+  {
+   "id": "y8",
+   "start": 274.24,
+   "line": "Did you just yawn?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "B10",
+    "title": [
+     "WHY YAWNS",
+     "ARE CONTAGIOUS"
+    ]
+   },
+   "end": 275.9
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 26.25,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 26.25,
+   "end": 54.99,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 54.99,
+   "end": 82.82,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 82.82,
+   "end": 111.14,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 111.14,
+   "end": 139.8,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 139.8,
+   "end": 166.0,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 166.0,
+   "end": 194.3,
+   "mood": "mystery",
+   "intensity": 0.4
+  },
+  {
+   "start": 194.3,
+   "end": 224.01,
+   "mood": "hopeful",
+   "intensity": 0.4
+  },
+  {
+   "start": 224.01,
+   "end": 252.54,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 252.54,
+   "end": 275.9,
+   "mood": "hopeful",
+   "intensity": 0.4
+  }
+ ]
+}
