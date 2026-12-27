@@ -1,0 +1,50 @@
+[
+ {
+  "id": "N01",
+  "name": "THE GIFT FACE",
+  "start": 0.0,
+  "end": 26.549
+ },
+ {
+  "id": "N02",
+  "name": "THE EXPENSIVE GIFT",
+  "start": 27.534,
+  "end": 52.466
+ },
+ {
+  "id": "N03",
+  "name": "THINGS VS MOMENTS",
+  "start": 52.998,
+  "end": 76.929
+ },
+ {
+  "id": "N04",
+  "name": "THE HOLIDAY LETDOWN",
+  "start": 77.462,
+  "end": 102.555
+ },
+ {
+  "id": "N05",
+  "name": "WHERE DID THE YEAR GO?",
+  "start": 103.12,
+  "end": 128.878
+ },
+ {
+  "id": "N06",
+  "name": "THE FRESH START",
+  "start": 129.842,
+  "end": 156.74
+ },
+ {
+  "id": "N07",
+  "name": "DON'T ANNOUNCE IT",
+  "start": 157.715,
+  "end": 181.34
+ },
+ {
+  "id": "N08",
+  "name": "THE IF-THEN TRICK",
+  "start": 182.28,
+  "end": 210.166
+ }
+]
