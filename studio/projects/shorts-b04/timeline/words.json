@@ -1,0 +1,2970 @@
+{
+"source": "pause-aligned script",
+"words": [
+{
+"word": "Everyone",
+"start": 0.0,
+"end": 0.468
+},
+{
+"word": "goes",
+"start": 0.509,
+"end": 0.717
+},
+{
+"word": "around",
+"start": 0.735,
+"end": 1.073
+},
+{
+"word": "the",
+"start": 1.103,
+"end": 1.311
+},
+{
+"word": "table",
+"start": 1.329,
+"end": 1.667
+},
+{
+"word": "saying",
+"start": 1.697,
+"end": 1.905
+},
+{
+"word": "their",
+"start": 1.923,
+"end": 2.131
+},
+{
+"word": "name.",
+"start": 2.149,
+"end": 2.357
+},
+{
+"word": "The",
+"start": 2.845,
+"end": 3.066
+},
+{
+"word": "person",
+"start": 3.085,
+"end": 3.443
+},
+{
+"word": "right",
+"start": 3.475,
+"end": 3.695
+},
+{
+"word": "before",
+"start": 3.714,
+"end": 4.073
+},
+{
+"word": "you",
+"start": 4.104,
+"end": 4.325
+},
+{
+"word": "says",
+"start": 4.344,
+"end": 4.565
+},
+{
+"word": "theirs.",
+"start": 4.584,
+"end": 4.805
+},
+{
+"word": "And",
+"start": 5.397,
+"end": 5.623
+},
+{
+"word": "it's",
+"start": 5.643,
+"end": 5.869
+},
+{
+"word": "gone.",
+"start": 5.888,
+"end": 6.114
+},
+{
+"word": "Instantly.",
+"start": 6.471,
+"end": 7.009
+},
+{
+"word": "You",
+"start": 7.54,
+"end": 7.749
+},
+{
+"word": "heard",
+"start": 7.767,
+"end": 7.976
+},
+{
+"word": "it,",
+"start": 7.994,
+"end": 8.203
+},
+{
+"word": "but",
+"start": 8.222,
+"end": 8.43
+},
+{
+"word": "it",
+"start": 8.449,
+"end": 8.658
+},
+{
+"word": "never",
+"start": 8.676,
+"end": 9.015
+},
+{
+"word": "landed.",
+"start": 9.045,
+"end": 9.384
+},
+{
+"word": "Psychologists",
+"start": 10.015,
+"end": 10.781
+},
+{
+"word": "call",
+"start": 10.847,
+"end": 11.114
+},
+{
+"word": "this",
+"start": 11.137,
+"end": 11.403
+},
+{
+"word": "the",
+"start": 11.426,
+"end": 11.692
+},
+{
+"word": "next-in-line",
+"start": 11.716,
+"end": 12.315
+},
+{
+"word": "effect.",
+"start": 12.367,
+"end": 12.8
+},
+{
+"word": "Studies",
+"start": 13.422,
+"end": 13.786
+},
+{
+"word": "found",
+"start": 13.818,
+"end": 14.041
+},
+{
+"word": "people",
+"start": 14.061,
+"end": 14.425
+},
+{
+"word": "remember",
+"start": 14.456,
+"end": 14.96
+},
+{
+"word": "less",
+"start": 15.004,
+"end": 15.228
+},
+{
+"word": "of",
+"start": 15.247,
+"end": 15.471
+},
+{
+"word": "what",
+"start": 15.491,
+"end": 15.715
+},
+{
+"word": "was",
+"start": 15.734,
+"end": 15.958
+},
+{
+"word": "said",
+"start": 15.977,
+"end": 16.201
+},
+{
+"word": "just",
+"start": 16.221,
+"end": 16.445
+},
+{
+"word": "before",
+"start": 16.464,
+"end": 16.828
+},
+{
+"word": "their",
+"start": 16.86,
+"end": 17.083
+},
+{
+"word": "turn,",
+"start": 17.103,
+"end": 17.327
+},
+{
+"word": "because",
+"start": 17.346,
+"end": 17.71
+},
+{
+"word": "the",
+"start": 17.742,
+"end": 17.966
+},
+{
+"word": "brain",
+"start": 17.985,
+"end": 18.209
+},
+{
+"word": "is",
+"start": 18.228,
+"end": 18.452
+},
+{
+"word": "busy",
+"start": 18.472,
+"end": 18.836
+},
+{
+"word": "rehearsing",
+"start": 18.867,
+"end": 19.371
+},
+{
+"word": "what",
+"start": 19.415,
+"end": 19.639
+},
+{
+"word": "to",
+"start": 19.658,
+"end": 19.882
+},
+{
+"word": "say.",
+"start": 19.902,
+"end": 20.125
+},
+{
+"word": "It's",
+"start": 20.677,
+"end": 20.932
+},
+{
+"word": "not",
+"start": 20.954,
+"end": 21.208
+},
+{
+"word": "rude.",
+"start": 21.23,
+"end": 21.485
+},
+{
+"word": "It's",
+"start": 21.843,
+"end": 22.101
+},
+{
+"word": "nerves.",
+"start": 22.123,
+"end": 22.543
+},
+{
+"word": "Send",
+"start": 23.139,
+"end": 23.349
+},
+{
+"word": "this",
+"start": 23.367,
+"end": 23.577
+},
+{
+"word": "to",
+"start": 23.595,
+"end": 23.805
+},
+{
+"word": "the",
+"start": 23.823,
+"end": 24.033
+},
+{
+"word": "friend",
+"start": 24.051,
+"end": 24.261
+},
+{
+"word": "who",
+"start": 24.279,
+"end": 24.489
+},
+{
+"word": "forgets",
+"start": 24.508,
+"end": 24.849
+},
+{
+"word": "every",
+"start": 24.878,
+"end": 25.35
+},
+{
+"word": "name.",
+"start": 25.391,
+"end": 25.601
+},
+{
+"word": "Wait\u2026",
+"start": 26.187,
+"end": 26.353
+},
+{
+"word": "what",
+"start": 26.846,
+"end": 27.016
+},
+{
+"word": "was",
+"start": 27.031,
+"end": 27.2
+},
+{
+"word": "yours",
+"start": 27.215,
+"end": 27.384
+},
+{
+"word": "again?",
+"start": 27.399,
+"end": 27.674
+},
+{
+"word": "\"It's",
+"start": 28.27,
+"end": 28.57
+},
+{
+"word": "that",
+"start": 28.596,
+"end": 28.896
+},
+{
+"word": "actor\u2026",
+"start": 28.922,
+"end": 29.41
+},
+{
+"word": "from",
+"start": 29.452,
+"end": 29.752
+},
+{
+"word": "that",
+"start": 29.778,
+"end": 30.078
+},
+{
+"word": "movie\u2026",
+"start": 30.104,
+"end": 30.404
+},
+{
+"word": "with",
+"start": 30.43,
+"end": 30.73
+},
+{
+"word": "the\u2026",
+"start": 30.756,
+"end": 31.056
+},
+{
+"word": "you",
+"start": 31.476,
+"end": 31.689
+},
+{
+"word": "know!\"",
+"start": 31.707,
+"end": 31.92
+},
+{
+"word": "It's",
+"start": 32.509,
+"end": 32.75
+},
+{
+"word": "right",
+"start": 32.771,
+"end": 33.012
+},
+{
+"word": "there.",
+"start": 33.033,
+"end": 33.274
+},
+{
+"word": "On",
+"start": 33.295,
+"end": 33.537
+},
+{
+"word": "the",
+"start": 33.558,
+"end": 33.799
+},
+{
+"word": "tip",
+"start": 33.82,
+"end": 34.061
+},
+{
+"word": "of",
+"start": 34.082,
+"end": 34.323
+},
+{
+"word": "your",
+"start": 34.344,
+"end": 34.585
+},
+{
+"word": "tongue.",
+"start": 34.606,
+"end": 34.847
+},
+{
+"word": "Psychologists",
+"start": 35.459,
+"end": 36.1
+},
+{
+"word": "have",
+"start": 36.156,
+"end": 36.379
+},
+{
+"word": "studied",
+"start": 36.398,
+"end": 36.76
+},
+{
+"word": "this",
+"start": 36.792,
+"end": 37.015
+},
+{
+"word": "for",
+"start": 37.034,
+"end": 37.257
+},
+{
+"word": "decades.",
+"start": 37.277,
+"end": 37.778
+},
+{
+"word": "Diary",
+"start": 38.225,
+"end": 38.563
+},
+{
+"word": "studies",
+"start": 38.592,
+"end": 38.929
+},
+{
+"word": "suggest",
+"start": 38.959,
+"end": 39.296
+},
+{
+"word": "many",
+"start": 39.326,
+"end": 39.663
+},
+{
+"word": "people",
+"start": 39.693,
+"end": 40.03
+},
+{
+"word": "get",
+"start": 40.06,
+"end": 40.267
+},
+{
+"word": "it",
+"start": 40.285,
+"end": 40.493
+},
+{
+"word": "about",
+"start": 40.511,
+"end": 40.849
+},
+{
+"word": "once",
+"start": 40.878,
+"end": 41.086
+},
+{
+"word": "a",
+"start": 41.104,
+"end": 41.312
+},
+{
+"word": "week.",
+"start": 41.33,
+"end": 41.537
+},
+{
+"word": "Your",
+"start": 42.022,
+"end": 42.246
+},
+{
+"word": "brain",
+"start": 42.266,
+"end": 42.49
+},
+{
+"word": "finds",
+"start": 42.509,
+"end": 42.734
+},
+{
+"word": "the",
+"start": 42.753,
+"end": 42.977
+},
+{
+"word": "meaning",
+"start": 42.997,
+"end": 43.361
+},
+{
+"word": "of",
+"start": 43.393,
+"end": 43.617
+},
+{
+"word": "the",
+"start": 43.637,
+"end": 43.861
+},
+{
+"word": "word,",
+"start": 43.88,
+"end": 44.104
+},
+{
+"word": "but",
+"start": 44.124,
+"end": 44.348
+},
+{
+"word": "can't",
+"start": 44.368,
+"end": 44.592
+},
+{
+"word": "reach",
+"start": 44.611,
+"end": 44.836
+},
+{
+"word": "the",
+"start": 44.855,
+"end": 45.079
+},
+{
+"word": "sound",
+"start": 45.099,
+"end": 45.323
+},
+{
+"word": "of",
+"start": 45.342,
+"end": 45.567
+},
+{
+"word": "it.",
+"start": 45.586,
+"end": 45.81
+},
+{
+"word": "Often",
+"start": 46.286,
+"end": 46.607
+},
+{
+"word": "the",
+"start": 46.635,
+"end": 46.832
+},
+{
+"word": "first",
+"start": 46.85,
+"end": 47.047
+},
+{
+"word": "letter",
+"start": 47.064,
+"end": 47.385
+},
+{
+"word": "is",
+"start": 47.413,
+"end": 47.611
+},
+{
+"word": "right",
+"start": 47.628,
+"end": 47.825
+},
+{
+"word": "there",
+"start": 47.843,
+"end": 48.04
+},
+{
+"word": "too.",
+"start": 48.057,
+"end": 48.255
+},
+{
+"word": "Send",
+"start": 48.846,
+"end": 49.101
+},
+{
+"word": "this",
+"start": 49.123,
+"end": 49.377
+},
+{
+"word": "to",
+"start": 49.399,
+"end": 49.653
+},
+{
+"word": "the",
+"start": 49.675,
+"end": 49.93
+},
+{
+"word": "friend",
+"start": 49.952,
+"end": 50.206
+},
+{
+"word": "who",
+"start": 50.228,
+"end": 50.483
+},
+{
+"word": "says",
+"start": 50.505,
+"end": 50.759
+},
+{
+"word": "\"you",
+"start": 50.781,
+"end": 51.035
+},
+{
+"word": "know!\"",
+"start": 51.057,
+"end": 51.312
+},
+{
+"word": "all",
+"start": 51.334,
+"end": 51.588
+},
+{
+"word": "day.",
+"start": 51.61,
+"end": 51.864
+},
+{
+"word": "Now\u2026",
+"start": 52.49,
+"end": 52.783
+},
+{
+"word": "what's",
+"start": 53.195,
+"end": 53.389
+},
+{
+"word": "that",
+"start": 53.406,
+"end": 53.599
+},
+{
+"word": "actor's",
+"start": 53.616,
+"end": 53.931
+},
+{
+"word": "name?",
+"start": 53.958,
+"end": 54.152
+},
+{
+"word": "You",
+"start": 54.951,
+"end": 55.169
+},
+{
+"word": "raise",
+"start": 55.188,
+"end": 55.406
+},
+{
+"word": "your",
+"start": 55.425,
+"end": 55.642
+},
+{
+"word": "hand",
+"start": 55.661,
+"end": 55.879
+},
+{
+"word": "in",
+"start": 55.898,
+"end": 56.116
+},
+{
+"word": "class",
+"start": 56.135,
+"end": 56.352
+},
+{
+"word": "and",
+"start": 56.371,
+"end": 56.589
+},
+{
+"word": "say:",
+"start": 56.608,
+"end": 56.826
+},
+{
+"word": "\"Mom?\"",
+"start": 57.212,
+"end": 57.598
+},
+{
+"word": "To",
+"start": 57.987,
+"end": 58.149
+},
+{
+"word": "your",
+"start": 58.164,
+"end": 58.326
+},
+{
+"word": "teacher.",
+"start": 58.34,
+"end": 58.603
+},
+{
+"word": "The",
+"start": 59.094,
+"end": 59.314
+},
+{
+"word": "whole",
+"start": 59.333,
+"end": 59.69
+},
+{
+"word": "room",
+"start": 59.721,
+"end": 59.941
+},
+{
+"word": "hears",
+"start": 59.96,
+"end": 60.18
+},
+{
+"word": "it.",
+"start": 60.199,
+"end": 60.419
+},
+{
+"word": "Researchers",
+"start": 61.025,
+"end": 61.502
+},
+{
+"word": "who",
+"start": 61.543,
+"end": 61.755
+},
+{
+"word": "study",
+"start": 61.774,
+"end": 62.118
+},
+{
+"word": "slips",
+"start": 62.148,
+"end": 62.36
+},
+{
+"word": "of",
+"start": 62.379,
+"end": 62.591
+},
+{
+"word": "the",
+"start": 62.609,
+"end": 62.821
+},
+{
+"word": "tongue",
+"start": 62.84,
+"end": 63.052
+},
+{
+"word": "say",
+"start": 63.07,
+"end": 63.282
+},
+{
+"word": "mistakes",
+"start": 63.301,
+"end": 63.778
+},
+{
+"word": "like",
+"start": 63.819,
+"end": 64.031
+},
+{
+"word": "this",
+"start": 64.05,
+"end": 64.262
+},
+{
+"word": "usually",
+"start": 64.28,
+"end": 64.757
+},
+{
+"word": "swap",
+"start": 64.799,
+"end": 65.011
+},
+{
+"word": "in",
+"start": 65.029,
+"end": 65.241
+},
+{
+"word": "a",
+"start": 65.259,
+"end": 65.472
+},
+{
+"word": "word",
+"start": 65.49,
+"end": 65.702
+},
+{
+"word": "that's",
+"start": 65.72,
+"end": 65.932
+},
+{
+"word": "closely",
+"start": 65.951,
+"end": 66.428
+},
+{
+"word": "related.",
+"start": 66.469,
+"end": 66.946
+},
+{
+"word": "Mom",
+"start": 67.456,
+"end": 67.693
+},
+{
+"word": "and",
+"start": 67.714,
+"end": 67.952
+},
+{
+"word": "teacher",
+"start": 67.972,
+"end": 68.358
+},
+{
+"word": "are",
+"start": 68.392,
+"end": 68.63
+},
+{
+"word": "both",
+"start": 68.65,
+"end": 68.888
+},
+{
+"word": "people",
+"start": 68.909,
+"end": 69.295
+},
+{
+"word": "who",
+"start": 69.328,
+"end": 69.566
+},
+{
+"word": "look",
+"start": 69.587,
+"end": 69.824
+},
+{
+"word": "after",
+"start": 69.845,
+"end": 70.231
+},
+{
+"word": "you.",
+"start": 70.265,
+"end": 70.502
+},
+{
+"word": "So",
+"start": 70.891,
+"end": 71.102
+},
+{
+"word": "your",
+"start": 71.121,
+"end": 71.332
+},
+{
+"word": "brain",
+"start": 71.35,
+"end": 71.561
+},
+{
+"word": "grabbed",
+"start": 71.579,
+"end": 71.922
+},
+{
+"word": "the",
+"start": 71.952,
+"end": 72.163
+},
+{
+"word": "wrong",
+"start": 72.181,
+"end": 72.392
+},
+{
+"word": "file",
+"start": 72.41,
+"end": 72.753
+},
+{
+"word": "from",
+"start": 72.783,
+"end": 72.994
+},
+{
+"word": "the",
+"start": 73.012,
+"end": 73.223
+},
+{
+"word": "right",
+"start": 73.242,
+"end": 73.452
+},
+{
+"word": "drawer.",
+"start": 73.471,
+"end": 73.814
+},
+{
+"word": "It's",
+"start": 74.307,
+"end": 74.51
+},
+{
+"word": "not",
+"start": 74.527,
+"end": 74.73
+},
+{
+"word": "a",
+"start": 74.748,
+"end": 74.95
+},
+{
+"word": "secret",
+"start": 74.968,
+"end": 75.297
+},
+{
+"word": "meaning.",
+"start": 75.326,
+"end": 75.655
+},
+{
+"word": "It's",
+"start": 75.683,
+"end": 75.886
+},
+{
+"word": "a",
+"start": 75.904,
+"end": 76.106
+},
+{
+"word": "filing",
+"start": 76.124,
+"end": 76.453
+},
+{
+"word": "error.",
+"start": 76.482,
+"end": 76.811
+},
+{
+"word": "Send",
+"start": 77.432,
+"end": 77.646
+},
+{
+"word": "this",
+"start": 77.665,
+"end": 77.879
+},
+{
+"word": "to",
+"start": 77.898,
+"end": 78.112
+},
+{
+"word": "the",
+"start": 78.131,
+"end": 78.346
+},
+{
+"word": "friend",
+"start": 78.364,
+"end": 78.579
+},
+{
+"word": "who",
+"start": 78.597,
+"end": 78.812
+},
+{
+"word": "did",
+"start": 78.83,
+"end": 79.045
+},
+{
+"word": "this.",
+"start": 79.064,
+"end": 79.278
+},
+{
+"word": "And",
+"start": 79.827,
+"end": 80.024
+},
+{
+"word": "raise",
+"start": 80.042,
+"end": 80.239
+},
+{
+"word": "your",
+"start": 80.257,
+"end": 80.454
+},
+{
+"word": "hand",
+"start": 80.471,
+"end": 80.669
+},
+{
+"word": "if",
+"start": 80.686,
+"end": 80.884
+},
+{
+"word": "you",
+"start": 80.901,
+"end": 81.099
+},
+{
+"word": "have",
+"start": 81.116,
+"end": 81.314
+},
+{
+"word": "too\u2026",
+"start": 81.331,
+"end": 81.529
+},
+{
+"word": "Your",
+"start": 82.261,
+"end": 82.463
+},
+{
+"word": "friend",
+"start": 82.48,
+"end": 82.681
+},
+{
+"word": "shows",
+"start": 82.699,
+"end": 82.9
+},
+{
+"word": "you",
+"start": 82.918,
+"end": 83.119
+},
+{
+"word": "a",
+"start": 83.137,
+"end": 83.338
+},
+{
+"word": "photo",
+"start": 83.355,
+"end": 83.682
+},
+{
+"word": "of",
+"start": 83.711,
+"end": 83.912
+},
+{
+"word": "you.",
+"start": 83.93,
+"end": 84.131
+},
+{
+"word": "And",
+"start": 84.149,
+"end": 84.35
+},
+{
+"word": "you",
+"start": 84.367,
+"end": 84.569
+},
+{
+"word": "think:",
+"start": 84.586,
+"end": 84.787
+},
+{
+"word": "\"Delete",
+"start": 85.123,
+"end": 85.502
+},
+{
+"word": "that.",
+"start": 85.535,
+"end": 85.769
+},
+{
+"word": "I",
+"start": 85.789,
+"end": 86.023
+},
+{
+"word": "don't",
+"start": 86.043,
+"end": 86.276
+},
+{
+"word": "look",
+"start": 86.297,
+"end": 86.53
+},
+{
+"word": "like",
+"start": 86.551,
+"end": 86.784
+},
+{
+"word": "that.\"",
+"start": 86.805,
+"end": 87.038
+},
+{
+"word": "Here's",
+"start": 87.617,
+"end": 87.939
+},
+{
+"word": "why.",
+"start": 87.967,
+"end": 88.165
+},
+{
+"word": "You",
+"start": 88.658,
+"end": 88.875
+},
+{
+"word": "mostly",
+"start": 88.894,
+"end": 89.246
+},
+{
+"word": "see",
+"start": 89.276,
+"end": 89.493
+},
+{
+"word": "your",
+"start": 89.512,
+"end": 89.728
+},
+{
+"word": "face",
+"start": 89.747,
+"end": 89.964
+},
+{
+"word": "in",
+"start": 89.982,
+"end": 90.199
+},
+{
+"word": "the",
+"start": 90.218,
+"end": 90.434
+},
+{
+"word": "mirror,",
+"start": 90.453,
+"end": 90.805
+},
+{
+"word": "flipped.",
+"start": 90.836,
+"end": 91.188
+},
+{
+"word": "In",
+"start": 91.699,
+"end": 91.901
+},
+{
+"word": "a",
+"start": 91.919,
+"end": 92.121
+},
+{
+"word": "classic",
+"start": 92.138,
+"end": 92.466
+},
+{
+"word": "study,",
+"start": 92.495,
+"end": 92.823
+},
+{
+"word": "people",
+"start": 92.851,
+"end": 93.179
+},
+{
+"word": "preferred",
+"start": 93.208,
+"end": 93.662
+},
+{
+"word": "a",
+"start": 93.701,
+"end": 93.903
+},
+{
+"word": "mirror-flipped",
+"start": 93.921,
+"end": 94.501
+},
+{
+"word": "photo",
+"start": 94.552,
+"end": 94.88
+},
+{
+"word": "of",
+"start": 94.908,
+"end": 95.11
+},
+{
+"word": "their",
+"start": 95.127,
+"end": 95.329
+},
+{
+"word": "own",
+"start": 95.347,
+"end": 95.549
+},
+{
+"word": "face,",
+"start": 95.566,
+"end": 95.768
+},
+{
+"word": "while",
+"start": 95.786,
+"end": 96.114
+},
+{
+"word": "their",
+"start": 96.142,
+"end": 96.344
+},
+{
+"word": "friends",
+"start": 96.362,
+"end": 96.563
+},
+{
+"word": "preferred",
+"start": 96.581,
+"end": 97.035
+},
+{
+"word": "the",
+"start": 97.075,
+"end": 97.277
+},
+{
+"word": "normal",
+"start": 97.294,
+"end": 97.622
+},
+{
+"word": "one.",
+"start": 97.651,
+"end": 97.852
+},
+{
+"word": "You",
+"start": 98.331,
+"end": 98.521
+},
+{
+"word": "like",
+"start": 98.537,
+"end": 98.727
+},
+{
+"word": "the",
+"start": 98.743,
+"end": 98.932
+},
+{
+"word": "face",
+"start": 98.949,
+"end": 99.138
+},
+{
+"word": "you're",
+"start": 99.155,
+"end": 99.344
+},
+{
+"word": "used",
+"start": 99.36,
+"end": 99.668
+},
+{
+"word": "to.",
+"start": 99.695,
+"end": 99.884
+},
+{
+"word": "Your",
+"start": 100.337,
+"end": 100.547
+},
+{
+"word": "friends",
+"start": 100.565,
+"end": 100.775
+},
+{
+"word": "like",
+"start": 100.793,
+"end": 101.003
+},
+{
+"word": "the",
+"start": 101.021,
+"end": 101.231
+},
+{
+"word": "face",
+"start": 101.249,
+"end": 101.459
+},
+{
+"word": "they're",
+"start": 101.477,
+"end": 101.687
+},
+{
+"word": "used",
+"start": 101.705,
+"end": 102.046
+},
+{
+"word": "to.",
+"start": 102.076,
+"end": 102.286
+},
+{
+"word": "Send",
+"start": 102.898,
+"end": 103.094
+},
+{
+"word": "this",
+"start": 103.111,
+"end": 103.307
+},
+{
+"word": "to",
+"start": 103.325,
+"end": 103.521
+},
+{
+"word": "the",
+"start": 103.538,
+"end": 103.734
+},
+{
+"word": "friend",
+"start": 103.751,
+"end": 103.947
+},
+{
+"word": "who",
+"start": 103.964,
+"end": 104.161
+},
+{
+"word": "deletes",
+"start": 104.178,
+"end": 104.619
+},
+{
+"word": "every",
+"start": 104.658,
+"end": 105.099
+},
+{
+"word": "photo.",
+"start": 105.137,
+"end": 105.456
+},
+{
+"word": "Now",
+"start": 106.181,
+"end": 106.379
+},
+{
+"word": "flip",
+"start": 106.396,
+"end": 106.594
+},
+{
+"word": "the",
+"start": 106.611,
+"end": 106.809
+},
+{
+"word": "camera\u2026",
+"start": 106.826,
+"end": 107.271
+},
+{
+"word": "better?",
+"start": 107.939,
+"end": 108.17
+},
+{
+"word": "\"Okay,",
+"start": 108.72,
+"end": 109.202
+},
+{
+"word": "everyone",
+"start": 109.244,
+"end": 109.911
+},
+{
+"word": "say",
+"start": 109.969,
+"end": 110.265
+},
+{
+"word": "cheese!\"",
+"start": 110.291,
+"end": 110.587
+},
+{
+"word": "And",
+"start": 111.138,
+"end": 111.38
+},
+{
+"word": "your",
+"start": 111.401,
+"end": 111.644
+},
+{
+"word": "face",
+"start": 111.665,
+"end": 111.907
+},
+{
+"word": "freezes",
+"start": 111.928,
+"end": 112.322
+},
+{
+"word": "into",
+"start": 112.356,
+"end": 112.75
+},
+{
+"word": "a",
+"start": 112.784,
+"end": 113.027
+},
+{
+"word": "smile",
+"start": 113.048,
+"end": 113.442
+},
+{
+"word": "you",
+"start": 113.476,
+"end": 113.718
+},
+{
+"word": "don't",
+"start": 113.739,
+"end": 113.982
+},
+{
+"word": "feel.",
+"start": 114.003,
+"end": 114.245
+},
+{
+"word": "Can",
+"start": 114.889,
+"end": 115.083
+},
+{
+"word": "people",
+"start": 115.099,
+"end": 115.414
+},
+{
+"word": "tell?",
+"start": 115.442,
+"end": 115.635
+},
+{
+"word": "Researchers",
+"start": 116.202,
+"end": 116.75
+},
+{
+"word": "who",
+"start": 116.798,
+"end": 117.041
+},
+{
+"word": "study",
+"start": 117.062,
+"end": 117.458
+},
+{
+"word": "smiles",
+"start": 117.493,
+"end": 117.889
+},
+{
+"word": "say",
+"start": 117.923,
+"end": 118.167
+},
+{
+"word": "a",
+"start": 118.188,
+"end": 118.431
+},
+{
+"word": "real",
+"start": 118.453,
+"end": 118.696
+},
+{
+"word": "smile",
+"start": 118.717,
+"end": 119.113
+},
+{
+"word": "usually",
+"start": 119.148,
+"end": 119.696
+},
+{
+"word": "reaches",
+"start": 119.743,
+"end": 120.139
+},
+{
+"word": "the",
+"start": 120.173,
+"end": 120.417
+},
+{
+"word": "eyes.",
+"start": 120.438,
+"end": 120.682
+},
+{
+"word": "The",
+"start": 121.128,
+"end": 121.383
+},
+{
+"word": "muscles",
+"start": 121.405,
+"end": 121.82
+},
+{
+"word": "around",
+"start": 121.856,
+"end": 122.27
+},
+{
+"word": "them",
+"start": 122.306,
+"end": 122.561
+},
+{
+"word": "squeeze,",
+"start": 122.583,
+"end": 122.838
+},
+{
+"word": "and",
+"start": 122.86,
+"end": 123.115
+},
+{
+"word": "the",
+"start": 123.137,
+"end": 123.392
+},
+{
+"word": "cheeks",
+"start": 123.415,
+"end": 123.67
+},
+{
+"word": "lift.",
+"start": 123.692,
+"end": 123.947
+},
+{
+"word": "A",
+"start": 124.461,
+"end": 124.678
+},
+{
+"word": "polite",
+"start": 124.697,
+"end": 125.05
+},
+{
+"word": "smile",
+"start": 125.08,
+"end": 125.433
+},
+{
+"word": "often",
+"start": 125.464,
+"end": 125.816
+},
+{
+"word": "stays",
+"start": 125.847,
+"end": 126.064
+},
+{
+"word": "around",
+"start": 126.083,
+"end": 126.436
+},
+{
+"word": "the",
+"start": 126.466,
+"end": 126.683
+},
+{
+"word": "mouth.",
+"start": 126.702,
+"end": 126.919
+},
+{
+"word": "The",
+"start": 127.386,
+"end": 127.6
+},
+{
+"word": "trick",
+"start": 127.618,
+"end": 127.832
+},
+{
+"word": "isn't",
+"start": 127.851,
+"end": 128.065
+},
+{
+"word": "to",
+"start": 128.083,
+"end": 128.297
+},
+{
+"word": "smile",
+"start": 128.316,
+"end": 128.663
+},
+{
+"word": "harder.",
+"start": 128.694,
+"end": 129.041
+},
+{
+"word": "It's",
+"start": 129.071,
+"end": 129.285
+},
+{
+"word": "to",
+"start": 129.304,
+"end": 129.518
+},
+{
+"word": "think",
+"start": 129.536,
+"end": 129.75
+},
+{
+"word": "of",
+"start": 129.769,
+"end": 129.983
+},
+{
+"word": "something",
+"start": 130.001,
+"end": 130.482
+},
+{
+"word": "funny.",
+"start": 130.524,
+"end": 130.872
+},
+{
+"word": "Send",
+"start": 131.458,
+"end": 131.649
+},
+{
+"word": "this",
+"start": 131.666,
+"end": 131.857
+},
+{
+"word": "to",
+"start": 131.873,
+"end": 132.065
+},
+{
+"word": "the",
+"start": 132.081,
+"end": 132.272
+},
+{
+"word": "friend",
+"start": 132.289,
+"end": 132.48
+},
+{
+"word": "with",
+"start": 132.497,
+"end": 132.688
+},
+{
+"word": "the",
+"start": 132.704,
+"end": 132.895
+},
+{
+"word": "photo",
+"start": 132.912,
+"end": 133.222
+},
+{
+"word": "smile.",
+"start": 133.249,
+"end": 133.56
+},
+{
+"word": "Okay\u2026",
+"start": 134.231,
+"end": 134.693
+},
+{
+"word": "now",
+"start": 135.091,
+"end": 135.395
+},
+{
+"word": "say",
+"start": 135.421,
+"end": 135.725
+},
+{
+"word": "cheese.",
+"start": 135.751,
+"end": 136.055
+},
+{
+"word": "Christmas",
+"start": 136.884,
+"end": 137.321
+},
+{
+"word": "is",
+"start": 137.358,
+"end": 137.627
+},
+{
+"word": "over.",
+"start": 137.65,
+"end": 138.087
+},
+{
+"word": "But",
+"start": 138.49,
+"end": 138.733
+},
+{
+"word": "that",
+"start": 138.754,
+"end": 138.997
+},
+{
+"word": "one",
+"start": 139.018,
+"end": 139.261
+},
+{
+"word": "Christmas",
+"start": 139.282,
+"end": 139.676
+},
+{
+"word": "song",
+"start": 139.711,
+"end": 139.953
+},
+{
+"word": "is",
+"start": 139.975,
+"end": 140.217
+},
+{
+"word": "still",
+"start": 140.238,
+"end": 140.481
+},
+{
+"word": "playing",
+"start": 140.502,
+"end": 140.745
+},
+{
+"word": "in",
+"start": 140.766,
+"end": 141.009
+},
+{
+"word": "your",
+"start": 141.03,
+"end": 141.273
+},
+{
+"word": "head.",
+"start": 141.294,
+"end": 141.537
+},
+{
+"word": "On",
+"start": 142.013,
+"end": 142.301
+},
+{
+"word": "repeat.",
+"start": 142.326,
+"end": 142.794
+},
+{
+"word": "Psychologists",
+"start": 143.312,
+"end": 144.036
+},
+{
+"word": "call",
+"start": 144.099,
+"end": 144.351
+},
+{
+"word": "it",
+"start": 144.373,
+"end": 144.625
+},
+{
+"word": "an",
+"start": 144.646,
+"end": 144.898
+},
+{
+"word": "earworm.",
+"start": 144.92,
+"end": 145.329
+},
+{
+"word": "Most",
+"start": 145.765,
+"end": 145.95
+},
+{
+"word": "people",
+"start": 145.966,
+"end": 146.267
+},
+{
+"word": "get",
+"start": 146.293,
+"end": 146.479
+},
+{
+"word": "them.",
+"start": 146.495,
+"end": 146.68
+},
+{
+"word": "And",
+"start": 147.025,
+"end": 147.195
+},
+{
+"word": "there's",
+"start": 147.21,
+"end": 147.487
+},
+{
+"word": "research",
+"start": 147.511,
+"end": 147.789
+},
+{
+"word": "on",
+"start": 147.813,
+"end": 147.983
+},
+{
+"word": "getting",
+"start": 147.998,
+"end": 148.275
+},
+{
+"word": "rid",
+"start": 148.299,
+"end": 148.47
+},
+{
+"word": "of",
+"start": 148.484,
+"end": 148.655
+},
+{
+"word": "them.",
+"start": 148.67,
+"end": 148.84
+},
+{
+"word": "In",
+"start": 149.305,
+"end": 149.566
+},
+{
+"word": "one",
+"start": 149.589,
+"end": 149.85
+},
+{
+"word": "study,",
+"start": 149.872,
+"end": 150.296
+},
+{
+"word": "chewing",
+"start": 150.333,
+"end": 150.757
+},
+{
+"word": "gum",
+"start": 150.794,
+"end": 151.055
+},
+{
+"word": "made",
+"start": 151.078,
+"end": 151.339
+},
+{
+"word": "earworms",
+"start": 151.361,
+"end": 151.786
+},
+{
+"word": "less",
+"start": 151.822,
+"end": 152.083
+},
+{
+"word": "frequent.",
+"start": 152.106,
+"end": 152.53
+},
+{
+"word": "Another",
+"start": 153.021,
+"end": 153.484
+},
+{
+"word": "found",
+"start": 153.524,
+"end": 153.73
+},
+{
+"word": "that",
+"start": 153.748,
+"end": 153.953
+},
+{
+"word": "a",
+"start": 153.971,
+"end": 154.177
+},
+{
+"word": "puzzle,",
+"start": 154.195,
+"end": 154.529
+},
+{
+"word": "like",
+"start": 154.558,
+"end": 154.764
+},
+{
+"word": "an",
+"start": 154.781,
+"end": 154.987
+},
+{
+"word": "anagram,",
+"start": 155.005,
+"end": 155.468
+},
+{
+"word": "can",
+"start": 155.508,
+"end": 155.714
+},
+{
+"word": "help,",
+"start": 155.732,
+"end": 155.937
+},
+{
+"word": "as",
+"start": 155.955,
+"end": 156.161
+},
+{
+"word": "long",
+"start": 156.179,
+"end": 156.384
+},
+{
+"word": "as",
+"start": 156.402,
+"end": 156.608
+},
+{
+"word": "it's",
+"start": 156.626,
+"end": 156.831
+},
+{
+"word": "not",
+"start": 156.849,
+"end": 157.055
+},
+{
+"word": "too",
+"start": 157.073,
+"end": 157.279
+},
+{
+"word": "hard.",
+"start": 157.296,
+"end": 157.502
+},
+{
+"word": "Send",
+"start": 158.127,
+"end": 158.369
+},
+{
+"word": "this",
+"start": 158.39,
+"end": 158.631
+},
+{
+"word": "to",
+"start": 158.652,
+"end": 158.894
+},
+{
+"word": "the",
+"start": 158.915,
+"end": 159.156
+},
+{
+"word": "friend",
+"start": 159.177,
+"end": 159.419
+},
+{
+"word": "singing",
+"start": 159.44,
+"end": 159.833
+},
+{
+"word": "that",
+"start": 159.867,
+"end": 160.108
+},
+{
+"word": "song",
+"start": 160.129,
+"end": 160.371
+},
+{
+"word": "right",
+"start": 160.392,
+"end": 160.633
+},
+{
+"word": "now.",
+"start": 160.654,
+"end": 160.896
+},
+{
+"word": "Sorry\u2026",
+"start": 161.308,
+"end": 161.717
+},
+{
+"word": "it's",
+"start": 161.753,
+"end": 162.004
+},
+{
+"word": "in",
+"start": 162.026,
+"end": 162.278
+},
+{
+"word": "your",
+"start": 162.3,
+"end": 162.552
+},
+{
+"word": "head",
+"start": 162.574,
+"end": 162.825
+},
+{
+"word": "now,",
+"start": 162.847,
+"end": 163.099
+},
+{
+"word": "isn't",
+"start": 163.121,
+"end": 163.372
+},
+{
+"word": "it?",
+"start": 163.394,
+"end": 163.646
+},
+{
+"word": "Try",
+"start": 164.24,
+"end": 164.398
+},
+{
+"word": "it.",
+"start": 164.412,
+"end": 164.57
+},
+{
+"word": "Tickle",
+"start": 165.047,
+"end": 165.392
+},
+{
+"word": "your",
+"start": 165.422,
+"end": 165.635
+},
+{
+"word": "own",
+"start": 165.653,
+"end": 165.866
+},
+{
+"word": "hand.",
+"start": 165.884,
+"end": 166.097
+},
+{
+"word": "Nothing.",
+"start": 166.808,
+"end": 167.174
+},
+{
+"word": "Why?",
+"start": 167.766,
+"end": 168.074
+},
+{
+"word": "Researchers",
+"start": 168.739,
+"end": 169.296
+},
+{
+"word": "found",
+"start": 169.345,
+"end": 169.593
+},
+{
+"word": "your",
+"start": 169.614,
+"end": 169.862
+},
+{
+"word": "brain",
+"start": 169.884,
+"end": 170.131
+},
+{
+"word": "predicts",
+"start": 170.153,
+"end": 170.556
+},
+{
+"word": "the",
+"start": 170.591,
+"end": 170.838
+},
+{
+"word": "touch",
+"start": 170.86,
+"end": 171.108
+},
+{
+"word": "from",
+"start": 171.129,
+"end": 171.377
+},
+{
+"word": "your",
+"start": 171.398,
+"end": 171.646
+},
+{
+"word": "own",
+"start": 171.668,
+"end": 171.916
+},
+{
+"word": "movement,",
+"start": 171.937,
+"end": 172.495
+},
+{
+"word": "and",
+"start": 172.543,
+"end": 172.791
+},
+{
+"word": "turns",
+"start": 172.812,
+"end": 173.06
+},
+{
+"word": "the",
+"start": 173.082,
+"end": 173.329
+},
+{
+"word": "feeling",
+"start": 173.351,
+"end": 173.754
+},
+{
+"word": "down.",
+"start": 173.789,
+"end": 174.036
+},
+{
+"word": "When",
+"start": 174.558,
+"end": 174.795
+},
+{
+"word": "someone",
+"start": 174.816,
+"end": 175.202
+},
+{
+"word": "else",
+"start": 175.235,
+"end": 175.472
+},
+{
+"word": "does",
+"start": 175.493,
+"end": 175.73
+},
+{
+"word": "it,",
+"start": 175.751,
+"end": 175.988
+},
+{
+"word": "your",
+"start": 176.009,
+"end": 176.246
+},
+{
+"word": "brain",
+"start": 176.267,
+"end": 176.504
+},
+{
+"word": "can't",
+"start": 176.525,
+"end": 176.762
+},
+{
+"word": "predict",
+"start": 176.783,
+"end": 177.169
+},
+{
+"word": "it,",
+"start": 177.202,
+"end": 177.439
+},
+{
+"word": "so",
+"start": 177.46,
+"end": 177.697
+},
+{
+"word": "it",
+"start": 177.718,
+"end": 177.955
+},
+{
+"word": "feels",
+"start": 177.976,
+"end": 178.213
+},
+{
+"word": "much",
+"start": 178.234,
+"end": 178.471
+},
+{
+"word": "stronger.",
+"start": 178.492,
+"end": 178.877
+},
+{
+"word": "It's",
+"start": 179.422,
+"end": 179.605
+},
+{
+"word": "the",
+"start": 179.621,
+"end": 179.805
+},
+{
+"word": "same",
+"start": 179.821,
+"end": 180.004
+},
+{
+"word": "reason",
+"start": 180.02,
+"end": 180.318
+},
+{
+"word": "a",
+"start": 180.344,
+"end": 180.527
+},
+{
+"word": "surprise",
+"start": 180.543,
+"end": 180.841
+},
+{
+"word": "tap",
+"start": 180.867,
+"end": 181.05
+},
+{
+"word": "on",
+"start": 181.066,
+"end": 181.249
+},
+{
+"word": "the",
+"start": 181.265,
+"end": 181.449
+},
+{
+"word": "shoulder",
+"start": 181.465,
+"end": 181.763
+},
+{
+"word": "makes",
+"start": 181.789,
+"end": 182.087
+},
+{
+"word": "you",
+"start": 182.112,
+"end": 182.296
+},
+{
+"word": "jump.",
+"start": 182.312,
+"end": 182.495
+},
+{
+"word": "Send",
+"start": 183.127,
+"end": 183.359
+},
+{
+"word": "this",
+"start": 183.379,
+"end": 183.611
+},
+{
+"word": "to",
+"start": 183.631,
+"end": 183.863
+},
+{
+"word": "the",
+"start": 183.883,
+"end": 184.115
+},
+{
+"word": "friend",
+"start": 184.135,
+"end": 184.367
+},
+{
+"word": "who's",
+"start": 184.387,
+"end": 184.619
+},
+{
+"word": "way",
+"start": 184.639,
+"end": 184.87
+},
+{
+"word": "too",
+"start": 184.891,
+"end": 185.122
+},
+{
+"word": "ticklish.",
+"start": 185.143,
+"end": 185.519
+},
+{
+"word": "Now\u2026",
+"start": 186.095,
+"end": 186.312
+},
+{
+"word": "try",
+"start": 186.719,
+"end": 186.879
+},
+{
+"word": "it",
+"start": 186.893,
+"end": 187.054
+},
+{
+"word": "again.",
+"start": 187.068,
+"end": 187.328
+},
+{
+"word": "Still",
+"start": 187.975,
+"end": 188.203
+},
+{
+"word": "nothing?",
+"start": 188.223,
+"end": 188.594
+},
+{
+"word": "A",
+"start": 189.3,
+"end": 189.505
+},
+{
+"word": "friend",
+"start": 189.523,
+"end": 189.727
+},
+{
+"word": "walks",
+"start": 189.745,
+"end": 189.95
+},
+{
+"word": "into",
+"start": 189.968,
+"end": 190.3
+},
+{
+"word": "your",
+"start": 190.329,
+"end": 190.534
+},
+{
+"word": "home",
+"start": 190.552,
+"end": 190.756
+},
+{
+"word": "and",
+"start": 190.774,
+"end": 190.979
+},
+{
+"word": "stops",
+"start": 190.997,
+"end": 191.202
+},
+{
+"word": "for",
+"start": 191.219,
+"end": 191.424
+},
+{
+"word": "a",
+"start": 191.442,
+"end": 191.647
+},
+{
+"word": "second.",
+"start": 191.664,
+"end": 191.997
+},
+{
+"word": "Can",
+"start": 192.577,
+"end": 192.766
+},
+{
+"word": "they",
+"start": 192.782,
+"end": 192.971
+},
+{
+"word": "smell",
+"start": 192.988,
+"end": 193.177
+},
+{
+"word": "something?",
+"start": 193.193,
+"end": 193.618
+},
+{
+"word": "You",
+"start": 194.161,
+"end": 194.428
+},
+{
+"word": "can't.",
+"start": 194.452,
+"end": 194.719
+},
+{
+"word": "Your",
+"start": 195.197,
+"end": 195.45
+},
+{
+"word": "nose",
+"start": 195.472,
+"end": 195.725
+},
+{
+"word": "stops",
+"start": 195.747,
+"end": 196.0
+},
+{
+"word": "noticing",
+"start": 196.022,
+"end": 196.591
+},
+{
+"word": "smells",
+"start": 196.64,
+"end": 196.893
+},
+{
+"word": "that",
+"start": 196.915,
+"end": 197.168
+},
+{
+"word": "are",
+"start": 197.19,
+"end": 197.443
+},
+{
+"word": "always",
+"start": 197.465,
+"end": 197.876
+},
+{
+"word": "there.",
+"start": 197.912,
+"end": 198.165
+},
+{
+"word": "Scientists",
+"start": 198.73,
+"end": 199.174
+},
+{
+"word": "call",
+"start": 199.213,
+"end": 199.486
+},
+{
+"word": "it",
+"start": 199.51,
+"end": 199.784
+},
+{
+"word": "adaptation.",
+"start": 199.807,
+"end": 200.594
+},
+{
+"word": "It",
+"start": 201.121,
+"end": 201.398
+},
+{
+"word": "frees",
+"start": 201.422,
+"end": 201.699
+},
+{
+"word": "your",
+"start": 201.723,
+"end": 202.001
+},
+{
+"word": "brain",
+"start": 202.025,
+"end": 202.302
+},
+{
+"word": "to",
+"start": 202.326,
+"end": 202.603
+},
+{
+"word": "notice",
+"start": 202.627,
+"end": 203.077
+},
+{
+"word": "new",
+"start": 203.117,
+"end": 203.394
+},
+{
+"word": "smells,",
+"start": 203.418,
+"end": 203.695
+},
+{
+"word": "like",
+"start": 203.719,
+"end": 203.996
+},
+{
+"word": "smoke,",
+"start": 204.02,
+"end": 204.297
+},
+{
+"word": "or",
+"start": 204.322,
+"end": 204.599
+},
+{
+"word": "food.",
+"start": 204.623,
+"end": 204.9
+},
+{
+"word": "That's",
+"start": 205.437,
+"end": 205.643
+},
+{
+"word": "why",
+"start": 205.661,
+"end": 205.867
+},
+{
+"word": "every",
+"start": 205.885,
+"end": 206.348
+},
+{
+"word": "house",
+"start": 206.388,
+"end": 206.594
+},
+{
+"word": "has",
+"start": 206.612,
+"end": 206.818
+},
+{
+"word": "a",
+"start": 206.835,
+"end": 207.041
+},
+{
+"word": "smell,",
+"start": 207.059,
+"end": 207.265
+},
+{
+"word": "except",
+"start": 207.691,
+"end": 208.205
+},
+{
+"word": "yours.",
+"start": 208.25,
+"end": 208.566
+},
+{
+"word": "Send",
+"start": 209.192,
+"end": 209.36
+},
+{
+"word": "this",
+"start": 209.375,
+"end": 209.543
+},
+{
+"word": "to",
+"start": 209.558,
+"end": 209.726
+},
+{
+"word": "the",
+"start": 209.74,
+"end": 209.909
+},
+{
+"word": "friend",
+"start": 209.923,
+"end": 210.092
+},
+{
+"word": "who's",
+"start": 210.106,
+"end": 210.274
+},
+{
+"word": "about",
+"start": 210.289,
+"end": 210.562
+},
+{
+"word": "to",
+"start": 210.586,
+"end": 210.754
+},
+{
+"word": "visit.",
+"start": 210.769,
+"end": 211.042
+},
+{
+"word": "And",
+"start": 211.566,
+"end": 211.795
+},
+{
+"word": "next",
+"start": 211.815,
+"end": 212.044
+},
+{
+"word": "time",
+"start": 212.064,
+"end": 212.293
+},
+{
+"word": "you",
+"start": 212.313,
+"end": 212.542
+},
+{
+"word": "come",
+"start": 212.561,
+"end": 212.79
+},
+{
+"word": "home",
+"start": 212.81,
+"end": 213.039
+},
+{
+"word": "from",
+"start": 213.059,
+"end": 213.288
+},
+{
+"word": "a",
+"start": 213.815,
+"end": 214.03
+},
+{
+"word": "trip\u2026",
+"start": 214.049,
+"end": 214.265
+},
+{
+"word": "sniff.",
+"start": 214.283,
+"end": 214.499
+}
+]
+}
