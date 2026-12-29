@@ -110,7 +110,15 @@ Target audience: USA. US Eastern is UTC−5 until 8 Mar 2027 (then UTC−4: make
 | S08 Practiced your order 10 times and still messed it up? ☕ | itbbCwsicdI | uploaded private + scheduled Mon 4 Jan 2027, 10:30 PM |
 | B08 Voice shaking when you present? Try this 🎤 | joeBNxHNtNI | uploaded private + scheduled Tue 5 Jan 2027, 6:30 AM |
 | B09 Why you stare at your own face on video calls 💻 | OUgSDLsXJcE | uploaded private + scheduled Tue 5 Jan 2027, 2:30 PM |
-| next Shorts needed from | — | Tue 5 Jan 2027, 10:30 PM (retitles + playlists in channel/fixes/2026-12-07.json still not applied: 403 quota on 27 and 29 Dec) |
+| C01 Forgot their name 2 seconds after hearing it? 😳 | O6h59daRQVM | uploaded private + scheduled Tue 5 Jan 2027, 10:30 PM |
+| C02 It's on the tip of your tongue… why? 👅 | sJHrCmbeoXo | uploaded private + scheduled Wed 6 Jan 2027, 6:30 AM |
+| C03 Called your teacher "Mom"? Here's why 🙋 | TC11OscXW-c | uploaded private + scheduled Wed 6 Jan 2027, 2:30 PM |
+| C04 Why you hate photos of yourself 📸 | dYB4gf6wPvI | uploaded private + scheduled Wed 6 Jan 2027, 10:30 PM |
+| C05 Can people tell your smile is fake? 😁 | — | built; 429 on 29 Dec → upload 30 Dec, publish Thu 7 Jan 2027, 6:30 AM |
+| C06 That Christmas song still stuck in your head? 🎵 | — | built; 429 on 29 Dec → upload 30 Dec, publish Thu 7 Jan 2027, 2:30 PM |
+| C07 Why you can't tickle yourself 🪶 | — | built; 429 on 29 Dec → upload 30 Dec, publish Thu 7 Jan 2027, 10:30 PM |
+| C08 Does your house smell? You'd never know 👃 | — | built; 429 on 29 Dec → upload 30 Dec, publish Fri 8 Jan 2027, 6:30 AM |
+| next Shorts needed from | — | Fri 8 Jan 2027, 2:30 PM (retitles + playlists in channel/fixes/2026-12-07.json still not applied: 403 quota on 27 and 29 Dec) |
 
 ### Performance lessons (update as data comes in)
 - 13 Nov 2026 (day 1–2): ep02 Short 1 "you too to a waiter" = 1,417 views / 32 likes in 18 h (best). ep01 Short = 585.

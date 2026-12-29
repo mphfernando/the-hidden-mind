@@ -22,7 +22,9 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2027-01-05T17:00:00Z"
+  "publishAt": "2027-01-05T17:00:00Z",
+  "youtube_id": "O6h59daRQVM",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-05T17:00:00Z"
  },
  {
   "id": "C02",
@@ -47,7 +49,9 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2027-01-06T01:00:00Z"
+  "publishAt": "2027-01-06T01:00:00Z",
+  "youtube_id": "sJHrCmbeoXo",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-06T01:00:00Z"
  },
  {
   "id": "C03",
@@ -72,7 +76,9 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2027-01-06T09:00:00Z"
+  "publishAt": "2027-01-06T09:00:00Z",
+  "youtube_id": "TC11OscXW-c",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-06T09:00:00Z"
  },
  {
   "id": "C04",
@@ -97,7 +103,9 @@
   ],
   "categoryId": "27",
   "madeForKids": false,
-  "publishAt": "2027-01-06T17:00:00Z"
+  "publishAt": "2027-01-06T17:00:00Z",
+  "youtube_id": "dYB4gf6wPvI",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-06T17:00:00Z"
  },
  {
   "id": "C05",
