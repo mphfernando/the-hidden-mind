@@ -88,8 +88,29 @@ Target audience: USA. US Eastern is UTC−5 until 8 Mar 2027 (then UTC−4: make
 | ep01 extra Short Overthinking isn't you caring too much 🛡️ | MbzqJTDHlgk | uploaded private + scheduled Sun 29 Nov 2026, 2:30 PM |
 | ep01 extra Short Your mind wanders almost half the time 🧠 | qHFYnpohAfs | uploaded private + scheduled Sun 29 Nov 2026, 10:30 PM |
 | (gap) | — | Fri 27 Nov 2026: no Shorts went out (planned Tue–Thu extras missed their slots; rescheduled to Sat/Sun) |
-| batch01 S03/S04/S08 + batch02 (10) + batch03 New Year (8) | — | 27 Dec: API upload 429 (daily limit) → zips + schedule sheets sent; 28 Dec token card expired unanswered (no Shorts 28–29 Dec); rescheduled Tue 29 Dec 10:30 PM → Tue 5 Jan 2:30 PM, holiday Shorts first (order in episodes/*/shorts.json publishAt) |
-| next Shorts needed from | — | Tue 5 Jan 2027, 10:30 PM |
+| (gap) | — | 8 Dec – 29 Dec 2026: no new Shorts (token cards expired; container rebuilds). 28 Dec card expired too |
+| N01 Faked loving a gift? Your brain did it on purpose 🎁 | Jhb8H2OrogI | uploaded private + scheduled Tue 29 Dec 2026, 10:30 PM |
+| B02 Pushed a "pull" door? It might not be your fault 🚪 | y-6_5DjbMYk | uploaded private + scheduled Wed 30 Dec 2026, 6:30 AM |
+| N04 Post-holiday blues? Here's why you feel flat 😶 | cDflbeuZVZk | uploaded private + scheduled Wed 30 Dec 2026, 2:30 PM |
+| N02 Does an expensive gift mean more love? Science says no 💸 | G981zLbsbNQ | uploaded private + scheduled Wed 30 Dec 2026, 10:30 PM |
+| N05 Where did the year go? Why time flies ⏳ | 9W55EctRzFg | uploaded private + scheduled Thu 31 Dec 2026, 6:30 AM |
+| N03 Can you remember last year's gifts? 🎄 | LNCY26mPB90 | uploaded private + scheduled Thu 31 Dec 2026, 2:30 PM |
+| B01 Hug or handshake? Why it always goes wrong 🤝 | aoQGL0oJsJE | uploaded private + scheduled Thu 31 Dec 2026, 10:30 PM |
+| N06 "New year, new me"? It's called the fresh start effect 🎆 | fW6fUDNr59g | uploaded private + scheduled Fri 1 Jan 2027, 6:30 AM |
+| N08 How to make your resolution actually stick ✅ | S27IlH5yBcM | uploaded private + scheduled Fri 1 Jan 2027, 2:30 PM |
+| B03 Tripped in public and started jogging? 🏃 | f54RoQHE2bQ | uploaded private + scheduled Fri 1 Jan 2027, 10:30 PM |
+| N07 Don't announce your New Year's resolution 🤫 | W2Y2zPiQBsQ | uploaded private + scheduled Sat 2 Jan 2027, 6:30 AM |
+| B06 The awkward door-hold jog 🏃‍♂️🚪 | Pu3gFKzDiRc | uploaded private + scheduled Sat 2 Jan 2027, 2:30 PM |
+| B07 Why elevators feel so awkward 🛗 | TlzClCpBHhQ | uploaded private + scheduled Sat 2 Jan 2027, 10:30 PM |
+| B04 Turned around… but they called someone else? 👀 | lvnJZ-QTTCw | uploaded private + scheduled Sun 3 Jan 2027, 6:30 AM |
+| B05 Felt your phone buzz… but it didn't? 📳 | kCPZflPEzrA | uploaded private + scheduled Sun 3 Jan 2027, 2:30 PM |
+| B10 Why yawns are contagious 🥱 | ngz9aHkbmm0 | uploaded private + scheduled Sun 3 Jan 2027, 10:30 PM |
+| S03 Why you forget why you walked into a room 🚪 | 5WmmPdUZGEk | uploaded private + scheduled Mon 4 Jan 2027, 6:30 AM |
+| S04 Why your recorded voice sounds so weird 🎙️ | fl95SvsARg8 | uploaded private + scheduled Mon 4 Jan 2027, 2:30 PM |
+| S08 Practiced your order 10 times and still messed it up? ☕ | itbbCwsicdI | uploaded private + scheduled Mon 4 Jan 2027, 10:30 PM |
+| B08 Voice shaking when you present? Try this 🎤 | joeBNxHNtNI | uploaded private + scheduled Tue 5 Jan 2027, 6:30 AM |
+| B09 Why you stare at your own face on video calls 💻 | OUgSDLsXJcE | uploaded private + scheduled Tue 5 Jan 2027, 2:30 PM |
+| next Shorts needed from | — | Tue 5 Jan 2027, 10:30 PM (retitles + playlists in channel/fixes/2026-12-07.json still not applied: 403 quota on 27 and 29 Dec) |
 
 ### Performance lessons (update as data comes in)
 - 13 Nov 2026 (day 1–2): ep02 Short 1 "you too to a waiter" = 1,417 views / 32 likes in 18 h (best). ep01 Short = 585.
@@ -110,7 +131,7 @@ Target audience: USA. US Eastern is UTC−5 until 8 Mar 2027 (then UTC−4: make
 - 19 Nov 2026: tokens edited in the environment settings do NOT reach a running session: use the credential card.
   `youtube_upload.py` now sends `publishAt` from the metadata JSON (UTC) so uploads are scheduled automatically.
 - 19 Nov 2026: the Playground project also has a DAILY UPLOAD limit (429 rateLimitExceeded, "Video Uploads per day"),
-  separate from the read quota; it is not a fixed reset time: 429 at 18:55 UTC 22 Nov, uploads worked again by 19:20 UTC (hit again 19 Nov after 5 uploads in a row: episode + 4 Shorts). When it hits, upload the rest the next
+  separate from the read quota; it is not a fixed reset time (29 Dec 08:50 UTC: 21 uploads in a row all succeeded, then reads were 403): 429 at 18:55 UTC 22 Nov, uploads worked again by 19:20 UTC (hit again 19 Nov after 5 uploads in a row: episode + 4 Shorts). When it hits, upload the rest the next
   day after 08:00 UTC with a fresh token, or the owner uploads in YouTube Studio with the metadata JSON text.
 - 22 Nov 2026 ANALYTICS (12–19 Nov, `tools/youtube_stats.py`, saved in channel/analytics/): ~9,000 views, 13 subs.
   96% of views come from the Shorts feed; 99.6% of viewers are not subscribed. Every Short plateaus at ~1,000–1,450 views

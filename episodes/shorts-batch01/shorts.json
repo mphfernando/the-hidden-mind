@@ -196,7 +196,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-04T01:00:00Z",
-  "series": 19
+  "series": 19,
+  "youtube_id": "5WmmPdUZGEk",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-04T01:00:00Z"
  },
  {
   "id": "S04",
@@ -220,7 +222,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-04T09:00:00Z",
-  "series": 20
+  "series": 20,
+  "youtube_id": "fl95SvsARg8",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-04T09:00:00Z"
  },
  {
   "id": "S08",
@@ -244,6 +248,8 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-04T17:00:00Z",
-  "series": 21
+  "series": 21,
+  "youtube_id": "itbbCwsicdI",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-04T17:00:00Z"
  }
 ]

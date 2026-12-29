@@ -21,7 +21,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "series_ny": 1,
-  "publishAt": "2026-12-29T17:00:00Z"
+  "publishAt": "2026-12-29T17:00:00Z",
+  "youtube_id": "Jhb8H2OrogI",
+  "status": "uploaded PRIVATE via API, publishAt 2026-12-29T17:00:00Z"
  },
  {
   "id": "N02",
@@ -45,7 +47,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "series_ny": 2,
-  "publishAt": "2026-12-30T17:00:00Z"
+  "publishAt": "2026-12-30T17:00:00Z",
+  "youtube_id": "G981zLbsbNQ",
+  "status": "uploaded PRIVATE via API, publishAt 2026-12-30T17:00:00Z"
  },
  {
   "id": "N03",
@@ -69,7 +73,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "series_ny": 3,
-  "publishAt": "2026-12-31T09:00:00Z"
+  "publishAt": "2026-12-31T09:00:00Z",
+  "youtube_id": "LNCY26mPB90",
+  "status": "uploaded PRIVATE via API, publishAt 2026-12-31T09:00:00Z"
  },
  {
   "id": "N04",
@@ -93,7 +99,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "series_ny": 4,
-  "publishAt": "2026-12-30T09:00:00Z"
+  "publishAt": "2026-12-30T09:00:00Z",
+  "youtube_id": "cDflbeuZVZk",
+  "status": "uploaded PRIVATE via API, publishAt 2026-12-30T09:00:00Z"
  },
  {
   "id": "N05",
@@ -117,7 +125,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "series_ny": 5,
-  "publishAt": "2026-12-31T01:00:00Z"
+  "publishAt": "2026-12-31T01:00:00Z",
+  "youtube_id": "9W55EctRzFg",
+  "status": "uploaded PRIVATE via API, publishAt 2026-12-31T01:00:00Z"
  },
  {
   "id": "N06",
@@ -141,7 +151,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "series_ny": 6,
-  "publishAt": "2027-01-01T01:00:00Z"
+  "publishAt": "2027-01-01T01:00:00Z",
+  "youtube_id": "fW6fUDNr59g",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-01T01:00:00Z"
  },
  {
   "id": "N07",
@@ -165,7 +177,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "series_ny": 7,
-  "publishAt": "2027-01-02T01:00:00Z"
+  "publishAt": "2027-01-02T01:00:00Z",
+  "youtube_id": "W2Y2zPiQBsQ",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-02T01:00:00Z"
  },
  {
   "id": "N08",
@@ -189,6 +203,8 @@
   "categoryId": "27",
   "madeForKids": false,
   "series_ny": 8,
-  "publishAt": "2027-01-01T09:00:00Z"
+  "publishAt": "2027-01-01T09:00:00Z",
+  "youtube_id": "S27IlH5yBcM",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-01T09:00:00Z"
  }
 ]

@@ -21,7 +21,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2026-12-30T01:00:00Z",
-  "series": 11
+  "series": 11,
+  "youtube_id": "y-6_5DjbMYk",
+  "status": "uploaded PRIVATE via API, publishAt 2026-12-30T01:00:00Z"
  },
  {
   "id": "B01",
@@ -45,7 +47,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2026-12-31T17:00:00Z",
-  "series": 12
+  "series": 12,
+  "youtube_id": "aoQGL0oJsJE",
+  "status": "uploaded PRIVATE via API, publishAt 2026-12-31T17:00:00Z"
  },
  {
   "id": "B03",
@@ -69,7 +73,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-01T17:00:00Z",
-  "series": 13
+  "series": 13,
+  "youtube_id": "f54RoQHE2bQ",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-01T17:00:00Z"
  },
  {
   "id": "B06",
@@ -93,7 +99,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-02T09:00:00Z",
-  "series": 14
+  "series": 14,
+  "youtube_id": "Pu3gFKzDiRc",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-02T09:00:00Z"
  },
  {
   "id": "B07",
@@ -117,7 +125,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-02T17:00:00Z",
-  "series": 15
+  "series": 15,
+  "youtube_id": "TlzClCpBHhQ",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-02T17:00:00Z"
  },
  {
   "id": "B04",
@@ -141,7 +151,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-03T01:00:00Z",
-  "series": 16
+  "series": 16,
+  "youtube_id": "lvnJZ-QTTCw",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-03T01:00:00Z"
  },
  {
   "id": "B05",
@@ -165,7 +177,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-03T09:00:00Z",
-  "series": 17
+  "series": 17,
+  "youtube_id": "kCPZflPEzrA",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-03T09:00:00Z"
  },
  {
   "id": "B10",
@@ -189,7 +203,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-03T17:00:00Z",
-  "series": 18
+  "series": 18,
+  "youtube_id": "ngz9aHkbmm0",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-03T17:00:00Z"
  },
  {
   "id": "B08",
@@ -213,7 +229,9 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-05T01:00:00Z",
-  "series": 22
+  "series": 22,
+  "youtube_id": "joeBNxHNtNI",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-05T01:00:00Z"
  },
  {
   "id": "B09",
@@ -237,6 +255,8 @@
   "categoryId": "27",
   "madeForKids": false,
   "publishAt": "2027-01-05T09:00:00Z",
-  "series": 23
+  "series": 23,
+  "youtube_id": "OUgSDLsXJcE",
+  "status": "uploaded PRIVATE via API, publishAt 2027-01-05T09:00:00Z"
  }
 ]
