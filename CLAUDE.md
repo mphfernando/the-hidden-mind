@@ -88,8 +88,8 @@ Target audience: USA. US Eastern is UTC−5 until 8 Mar 2027 (then UTC−4: make
 | ep01 extra Short Overthinking isn't you caring too much 🛡️ | MbzqJTDHlgk | uploaded private + scheduled Sun 29 Nov 2026, 2:30 PM |
 | ep01 extra Short Your mind wanders almost half the time 🧠 | qHFYnpohAfs | uploaded private + scheduled Sun 29 Nov 2026, 10:30 PM |
 | (gap) | — | Fri 27 Nov 2026: no Shorts went out (planned Tue–Thu extras missed their slots; rescheduled to Sat/Sun) |
-| batch01 S03/S04/S08 + batch02 (10) + batch03 New Year (8) | — | 27 Dec: API upload 429 (daily limit) → zips + schedule sheets sent; owner chose API upload from Mon 28 Dec (5/day); slots Mon 28 Dec 2:30 PM → Mon 4 Jan 6:30 AM (order in episodes/*/shorts.json publishAt) |
-| next Shorts needed from | — | Mon 4 Jan 2027, 2:30 PM |
+| batch01 S03/S04/S08 + batch02 (10) + batch03 New Year (8) | — | 27 Dec: API upload 429 (daily limit) → zips + schedule sheets sent; 28 Dec token card expired unanswered (no Shorts 28–29 Dec); rescheduled Tue 29 Dec 10:30 PM → Tue 5 Jan 6:30 AM, holiday Shorts first (order in episodes/*/shorts.json publishAt) |
+| next Shorts needed from | — | Tue 5 Jan 2027, 2:30 PM |
 
 ### Performance lessons (update as data comes in)
 - 13 Nov 2026 (day 1–2): ep02 Short 1 "you too to a waiter" = 1,417 views / 32 likes in 18 h (best). ep01 Short = 585.
