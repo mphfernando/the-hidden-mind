@@ -1,0 +1,1408 @@
+{
+ "title": "Shorts batch 04",
+ "duration": 214.9,
+ "shots": [
+  {
+   "id": "i1",
+   "start": 0,
+   "line": "Everyone goes around the table saying their name.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 2.7
+  },
+  {
+   "id": "i2",
+   "start": 2.7,
+   "line": "The person right before you says theirs.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 5.25
+  },
+  {
+   "id": "i3",
+   "start": 5.25,
+   "line": "And it's gone. Instantly.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 7.39
+  },
+  {
+   "id": "i4",
+   "start": 7.39,
+   "line": "You heard it, but it never landed.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 9.87
+  },
+  {
+   "id": "i5",
+   "start": 9.87,
+   "line": "Psychologists call this the next-in-line effect.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 13.27
+  },
+  {
+   "id": "i6",
+   "start": 13.27,
+   "line": "Studies found people remember less of what was said just before their turn, because the brain is busy rehearsing what to say.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 20.53
+  },
+  {
+   "id": "i7",
+   "start": 20.53,
+   "line": "It's not rude. It's nerves.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 22.99
+  },
+  {
+   "id": "i8",
+   "start": 22.99,
+   "line": "Send this to the friend who forgets every name.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 26.04
+  },
+  {
+   "id": "i9",
+   "start": 26.04,
+   "line": "Wait… what was yours again?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C01",
+    "title": [
+     "FORGOT THEIR NAME",
+     "IN 2 SECONDS?"
+    ]
+   },
+   "end": 28.17
+  },
+  {
+   "id": "j1",
+   "start": 28.17,
+   "line": "\"It's that actor… from that movie… with the… you know!\"",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C02",
+    "title": [
+     "IT'S ON THE",
+     "TIP OF YOUR TONGUE"
+    ]
+   },
+   "end": 32.36
+  },
+  {
+   "id": "j2",
+   "start": 32.36,
+   "line": "It's right there. On the tip of your tongue.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C02",
+    "title": [
+     "IT'S ON THE",
+     "TIP OF YOUR TONGUE"
+    ]
+   },
+   "end": 35.31
+  },
+  {
+   "id": "j3",
+   "start": 35.31,
+   "line": "Psychologists have studied this for decades.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C02",
+    "title": [
+     "IT'S ON THE",
+     "TIP OF YOUR TONGUE"
+    ]
+   },
+   "end": 38.08
+  },
+  {
+   "id": "j4",
+   "start": 38.08,
+   "line": "Diary studies suggest many people get it about once a week.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C02",
+    "title": [
+     "IT'S ON THE",
+     "TIP OF YOUR TONGUE"
+    ]
+   },
+   "end": 41.87
+  },
+  {
+   "id": "j5",
+   "start": 41.87,
+   "line": "Your brain finds the meaning of the word, but can't reach the sound of it.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C02",
+    "title": [
+     "IT'S ON THE",
+     "TIP OF YOUR TONGUE"
+    ]
+   },
+   "end": 46.14
+  },
+  {
+   "id": "j6",
+   "start": 46.14,
+   "line": "Often the first letter is right there too.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C02",
+    "title": [
+     "IT'S ON THE",
+     "TIP OF YOUR TONGUE"
+    ]
+   },
+   "end": 48.7
+  },
+  {
+   "id": "j7",
+   "start": 48.7,
+   "line": "Send this to the friend who says \"you know!\" all day.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C02",
+    "title": [
+     "IT'S ON THE",
+     "TIP OF YOUR TONGUE"
+    ]
+   },
+   "end": 52.34
+  },
+  {
+   "id": "j8",
+   "start": 52.34,
+   "line": "Now… what's that actor's name?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C02",
+    "title": [
+     "IT'S ON THE",
+     "TIP OF YOUR TONGUE"
+    ]
+   },
+   "end": 54.85
+  },
+  {
+   "id": "k1",
+   "start": 54.85,
+   "line": "You raise your hand in class and say: \"Mom?\"",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C03",
+    "title": [
+     "CALLED YOUR",
+     "TEACHER \"MOM\"?"
+    ]
+   },
+   "end": 57.84
+  },
+  {
+   "id": "k2",
+   "start": 57.84,
+   "line": "To your teacher. The whole room hears it.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C03",
+    "title": [
+     "CALLED YOUR",
+     "TEACHER \"MOM\"?"
+    ]
+   },
+   "end": 60.88
+  },
+  {
+   "id": "k3",
+   "start": 60.88,
+   "line": "Researchers who study slips of the tongue say mistakes like this usually swap in a word that's closely related.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C03",
+    "title": [
+     "CALLED YOUR",
+     "TEACHER \"MOM\"?"
+    ]
+   },
+   "end": 67.31
+  },
+  {
+   "id": "k4",
+   "start": 67.31,
+   "line": "Mom and teacher are both people who look after you.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C03",
+    "title": [
+     "CALLED YOUR",
+     "TEACHER \"MOM\"?"
+    ]
+   },
+   "end": 70.74
+  },
+  {
+   "id": "k5",
+   "start": 70.74,
+   "line": "So your brain grabbed the wrong file from the right drawer.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C03",
+    "title": [
+     "CALLED YOUR",
+     "TEACHER \"MOM\"?"
+    ]
+   },
+   "end": 74.16
+  },
+  {
+   "id": "k6",
+   "start": 74.16,
+   "line": "It's not a secret meaning. It's a filing error.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C03",
+    "title": [
+     "CALLED YOUR",
+     "TEACHER \"MOM\"?"
+    ]
+   },
+   "end": 77.28
+  },
+  {
+   "id": "k7",
+   "start": 77.28,
+   "line": "Send this to the friend who did this.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C03",
+    "title": [
+     "CALLED YOUR",
+     "TEACHER \"MOM\"?"
+    ]
+   },
+   "end": 79.68
+  },
+  {
+   "id": "k8",
+   "start": 79.68,
+   "line": "And raise your hand if you have too…",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C03",
+    "title": [
+     "CALLED YOUR",
+     "TEACHER \"MOM\"?"
+    ]
+   },
+   "end": 82.16
+  },
+  {
+   "id": "l1",
+   "start": 82.16,
+   "line": "Your friend shows you a photo of you.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C04",
+    "title": [
+     "HATE PHOTOS",
+     "OF YOURSELF?"
+    ]
+   },
+   "end": 84.0
+  },
+  {
+   "id": "l2",
+   "start": 84.0,
+   "line": "And you think: \"Delete that. I don't look like that.\"",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C04",
+    "title": [
+     "HATE PHOTOS",
+     "OF YOURSELF?"
+    ]
+   },
+   "end": 87.47
+  },
+  {
+   "id": "l3",
+   "start": 87.47,
+   "line": "Here's why. You mostly see your face in the mirror, flipped.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C04",
+    "title": [
+     "HATE PHOTOS",
+     "OF YOURSELF?"
+    ]
+   },
+   "end": 91.55
+  },
+  {
+   "id": "l4",
+   "start": 91.55,
+   "line": "In a classic study, people preferred a mirror-flipped photo of their own face, while their friends preferred the normal one.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C04",
+    "title": [
+     "HATE PHOTOS",
+     "OF YOURSELF?"
+    ]
+   },
+   "end": 98.18
+  },
+  {
+   "id": "l5",
+   "start": 98.18,
+   "line": "You like the face you're used to.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C04",
+    "title": [
+     "HATE PHOTOS",
+     "OF YOURSELF?"
+    ]
+   },
+   "end": 100.19
+  },
+  {
+   "id": "l6",
+   "start": 100.19,
+   "line": "Your friends like the face they're used to.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C04",
+    "title": [
+     "HATE PHOTOS",
+     "OF YOURSELF?"
+    ]
+   },
+   "end": 102.75
+  },
+  {
+   "id": "l7",
+   "start": 102.75,
+   "line": "Send this to the friend who deletes every photo.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C04",
+    "title": [
+     "HATE PHOTOS",
+     "OF YOURSELF?"
+    ]
+   },
+   "end": 106.03
+  },
+  {
+   "id": "l8",
+   "start": 106.03,
+   "line": "Now flip the camera… better?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C04",
+    "title": [
+     "HATE PHOTOS",
+     "OF YOURSELF?"
+    ]
+   },
+   "end": 108.62
+  },
+  {
+   "id": "m1",
+   "start": 108.62,
+   "line": "\"Okay, everyone say cheese!\"",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 110.99
+  },
+  {
+   "id": "m2",
+   "start": 110.99,
+   "line": "And your face freezes into a smile you don't feel.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 114.74
+  },
+  {
+   "id": "m3",
+   "start": 114.74,
+   "line": "Can people tell?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 116.05
+  },
+  {
+   "id": "m4",
+   "start": 116.05,
+   "line": "Researchers who study smiles say a real smile usually reaches the eyes.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 120.98
+  },
+  {
+   "id": "m5",
+   "start": 120.98,
+   "line": "The muscles around them squeeze, and the cheeks lift.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 124.31
+  },
+  {
+   "id": "m6",
+   "start": 124.31,
+   "line": "A polite smile often stays around the mouth.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 127.24
+  },
+  {
+   "id": "m7",
+   "start": 127.24,
+   "line": "The trick isn't to smile harder. It's to think of something funny.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 131.31
+  },
+  {
+   "id": "m8",
+   "start": 131.31,
+   "line": "Send this to the friend with the photo smile.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 134.08
+  },
+  {
+   "id": "m9",
+   "start": 134.08,
+   "line": "Okay… now say cheese.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C05",
+    "title": [
+     "CAN PEOPLE TELL",
+     "YOUR SMILE IS FAKE?"
+    ]
+   },
+   "end": 136.78
+  },
+  {
+   "id": "o1",
+   "start": 136.78,
+   "line": "Christmas is over. But that one Christmas song is still playing in your head. On repeat.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C06",
+    "title": [
+     "SONG STUCK",
+     "IN YOUR HEAD?"
+    ]
+   },
+   "end": 143.16
+  },
+  {
+   "id": "o2",
+   "start": 143.16,
+   "line": "Psychologists call it an earworm. Most people get them.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C06",
+    "title": [
+     "SONG STUCK",
+     "IN YOUR HEAD?"
+    ]
+   },
+   "end": 146.88
+  },
+  {
+   "id": "o3",
+   "start": 146.88,
+   "line": "And there's research on getting rid of them.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C06",
+    "title": [
+     "SONG STUCK",
+     "IN YOUR HEAD?"
+    ]
+   },
+   "end": 149.16
+  },
+  {
+   "id": "o4",
+   "start": 149.16,
+   "line": "In one study, chewing gum made earworms less frequent.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C06",
+    "title": [
+     "SONG STUCK",
+     "IN YOUR HEAD?"
+    ]
+   },
+   "end": 152.87
+  },
+  {
+   "id": "o5",
+   "start": 152.87,
+   "line": "Another found that a puzzle, like an anagram, can help, as long as it's not too hard.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C06",
+    "title": [
+     "SONG STUCK",
+     "IN YOUR HEAD?"
+    ]
+   },
+   "end": 157.98
+  },
+  {
+   "id": "o6",
+   "start": 157.98,
+   "line": "Send this to the friend singing that song right now.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C06",
+    "title": [
+     "SONG STUCK",
+     "IN YOUR HEAD?"
+    ]
+   },
+   "end": 161.16
+  },
+  {
+   "id": "o7",
+   "start": 161.16,
+   "line": "Sorry… it's in your head now, isn't it?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C06",
+    "title": [
+     "SONG STUCK",
+     "IN YOUR HEAD?"
+    ]
+   },
+   "end": 164.14
+  },
+  {
+   "id": "q1",
+   "start": 164.14,
+   "line": "Try it. Tickle your own hand.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C07",
+    "title": [
+     "WHY YOU CAN'T",
+     "TICKLE YOURSELF"
+    ]
+   },
+   "end": 166.66
+  },
+  {
+   "id": "q2",
+   "start": 166.66,
+   "line": "Nothing. Why?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C07",
+    "title": [
+     "WHY YOU CAN'T",
+     "TICKLE YOURSELF"
+    ]
+   },
+   "end": 168.59
+  },
+  {
+   "id": "q3",
+   "start": 168.59,
+   "line": "Researchers found your brain predicts the touch from your own movement, and turns the feeling down.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C07",
+    "title": [
+     "WHY YOU CAN'T",
+     "TICKLE YOURSELF"
+    ]
+   },
+   "end": 174.41
+  },
+  {
+   "id": "q4",
+   "start": 174.41,
+   "line": "When someone else does it, your brain can't predict it, so it feels much stronger.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C07",
+    "title": [
+     "WHY YOU CAN'T",
+     "TICKLE YOURSELF"
+    ]
+   },
+   "end": 179.27
+  },
+  {
+   "id": "q5",
+   "start": 179.27,
+   "line": "It's the same reason a surprise tap on the shoulder makes you jump.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C07",
+    "title": [
+     "WHY YOU CAN'T",
+     "TICKLE YOURSELF"
+    ]
+   },
+   "end": 182.98
+  },
+  {
+   "id": "q6",
+   "start": 182.98,
+   "line": "Send this to the friend who's way too ticklish.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C07",
+    "title": [
+     "WHY YOU CAN'T",
+     "TICKLE YOURSELF"
+    ]
+   },
+   "end": 185.94
+  },
+  {
+   "id": "q7",
+   "start": 185.94,
+   "line": "Now… try it again. Still nothing?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C07",
+    "title": [
+     "WHY YOU CAN'T",
+     "TICKLE YOURSELF"
+    ]
+   },
+   "end": 189.2
+  },
+  {
+   "id": "r1",
+   "start": 189.2,
+   "line": "A friend walks into your home and stops for a second. Can they smell something?",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "fade",
+    "dur": 0.25
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C08",
+    "title": [
+     "DOES YOUR",
+     "HOUSE SMELL?"
+    ]
+   },
+   "end": 194.01
+  },
+  {
+   "id": "r2",
+   "start": 194.01,
+   "line": "You can't.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C08",
+    "title": [
+     "DOES YOUR",
+     "HOUSE SMELL?"
+    ]
+   },
+   "end": 195.05
+  },
+  {
+   "id": "r3",
+   "start": 195.05,
+   "line": "Your nose stops noticing smells that are always there.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C08",
+    "title": [
+     "DOES YOUR",
+     "HOUSE SMELL?"
+    ]
+   },
+   "end": 198.58
+  },
+  {
+   "id": "r4",
+   "start": 198.58,
+   "line": "Scientists call it adaptation.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C08",
+    "title": [
+     "DOES YOUR",
+     "HOUSE SMELL?"
+    ]
+   },
+   "end": 200.97
+  },
+  {
+   "id": "r5",
+   "start": 200.97,
+   "line": "It frees your brain to notice new smells, like smoke, or food.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C08",
+    "title": [
+     "DOES YOUR",
+     "HOUSE SMELL?"
+    ]
+   },
+   "end": 205.29
+  },
+  {
+   "id": "r6",
+   "start": 205.29,
+   "line": "That's why every house has a smell, except yours.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C08",
+    "title": [
+     "DOES YOUR",
+     "HOUSE SMELL?"
+    ]
+   },
+   "end": 209.04
+  },
+  {
+   "id": "r7",
+   "start": 209.04,
+   "line": "Send this to the friend who's about to visit.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C08",
+    "title": [
+     "DOES YOUR",
+     "HOUSE SMELL?"
+    ]
+   },
+   "end": 211.42
+  },
+  {
+   "id": "r8",
+   "start": 211.42,
+   "line": "And next time you come home from a trip… sniff.",
+   "scene": "",
+   "set": "v",
+   "bars": null,
+   "in": {
+    "type": "cut"
+   },
+   "sfx": [],
+   "notes": "",
+   "params": {
+    "short": "C08",
+    "title": [
+     "DOES YOUR",
+     "HOUSE SMELL?"
+    ]
+   },
+   "end": 214.9
+  }
+ ],
+ "music": [
+  {
+   "start": 0,
+   "end": 28.17,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 28.17,
+   "end": 54.85,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 54.85,
+   "end": 82.16,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 82.16,
+   "end": 108.62,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 108.62,
+   "end": 136.78,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 136.78,
+   "end": 164.14,
+   "mood": "playful",
+   "intensity": 0.4
+  },
+  {
+   "start": 164.14,
+   "end": 189.2,
+   "mood": "wonder",
+   "intensity": 0.4
+  },
+  {
+   "start": 189.2,
+   "end": 214.9,
+   "mood": "mystery",
+   "intensity": 0.4
+  }
+ ]
+}

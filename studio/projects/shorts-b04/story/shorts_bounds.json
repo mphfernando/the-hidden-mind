@@ -1,0 +1,50 @@
+[
+ {
+  "id": "C01",
+  "name": "THE NAME CIRCLE",
+  "start": 0.0,
+  "end": 27.674
+ },
+ {
+  "id": "C02",
+  "name": "TIP OF THE TONGUE",
+  "start": 28.27,
+  "end": 54.152
+ },
+ {
+  "id": "C03",
+  "name": "YOU CALLED HER \"MOM\"",
+  "start": 54.951,
+  "end": 81.529
+ },
+ {
+  "id": "C04",
+  "name": "YOU HATE PHOTOS OF YOURSELF",
+  "start": 82.261,
+  "end": 108.17
+ },
+ {
+  "id": "C05",
+  "name": "THE FAKE PHOTO SMILE",
+  "start": 108.72,
+  "end": 136.055
+ },
+ {
+  "id": "C06",
+  "name": "THE SONG STUCK IN YOUR HEAD",
+  "start": 136.884,
+  "end": 163.646
+ },
+ {
+  "id": "C07",
+  "name": "YOU CAN'T TICKLE YOURSELF",
+  "start": 164.24,
+  "end": 188.594
+ },
+ {
+  "id": "C08",
+  "name": "DOES YOUR HOUSE SMELL?",
+  "start": 189.3,
+  "end": 214.499
+ }
+]
